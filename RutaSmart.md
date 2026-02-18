@@ -508,7 +508,40 @@ Net profit shall be calculated as:
 ```
 Net Profit = Total Income – Total Expenses
 ```
+---
 
+# 6.8 Real-Time Map Management
+
+## 6.8.1 Interactive Map View
+
+### Functional Description
+
+The system shall display an interactive map that supports:
+
+- Pan and zoom gestures
+- Route recentering (focus on current vehicle position)
+- Map layer controls (standard / satellite, optional)
+- Marker interaction (tap markers to view details)
+
+Two perspectives shall be available:
+
+- Transporter View: operational map to execute the route
+- Guardian View: tracking map for visibility and safety
+
+###Required Data
+
+- Active route identifier
+- Vehicle last known location (latitude, longitude, timestamp)
+- Student pickup/drop-off coordinates
+- Current route session status (Not started / In progress / Finished)
+
+###Business Rules
+
+- The map shall only display real-time tracking when a route session is In progress.
+- If there is no active route session, the map shall show route information in static mode (route path + stops) or show a “No active route” message.
+- Guardians shall only be able to view the map for routes where they have an associated student (privacy rule).
+
+---
 
 ---
 
