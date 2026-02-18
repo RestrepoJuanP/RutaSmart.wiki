@@ -130,6 +130,12 @@ The system shall authenticate users using unique credentials.
 ### FR20
 The system shall provide a monthly financial summary view.
 
+### FR21
+The system shall show an interactive map on real time.
+
+### FR22
+The system shall provide the user with a clear dashboard that includes the most important information overall.
+
 ---
 
 # 3.2 Usability Requirements
