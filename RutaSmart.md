@@ -316,6 +316,182 @@ The system shall provide a financial dashboard including:
 - Expenses categorized by type  
 - Monthly comparison view  
 
+---
+
+# 6.4 Student Management
+
+## 6.4.1 Student Registration
+
+The system shall allow the transporter to register new students in the mobile application.
+
+### Functional Description
+
+The transporter shall enter student information through a structured registration form.  
+Each student shall be associated with at least one guardian and optionally assigned to a route.
+
+### Required Data
+
+- First name  
+- Last name  
+- Identification number  
+- School name   
+- Pickup address  
+- Drop-off address (if different)  
+- Associated guardian  
+- Contact phone number 
+- Student status (Active / Inactive)  
+
+### Business Rules
+
+- Each student must be associated with at least one guardian.  
+- A student cannot be assigned to more than one active route for the same schedule.  
+- Student information must be editable only by authorized users.  
+- Inactive students shall not appear in active route lists.  
+
+---
+
+## 6.4.2 Student Information Consultation
+
+The system shall allow authorized users to consult and update student information.
+
+### Functional Capabilities
+
+- View student profile information  
+- Edit student data  
+- View assigned route  
+- View boarding history  
+- View billing history  
+
+---
+
+# 6.5 Route Assignment Management
+
+## 6.5.1 Student Assignment to Route
+
+The system shall allow the transporter to assign students to specific routes.
+
+### Functional Description
+
+The transporter shall select a route and assign one or more students based on availability and capacity.
+
+### Business Rules
+
+- The number of assigned students shall not exceed the vehicle passenger capacity.  
+- A student may only be assigned to one active route per schedule.  
+- Route assignment shall record the assignment start date.  
+- The system shall allow reassignment while preserving historical records.  
+
+---
+
+# 6.6 Boarding Management
+
+## 6.6.1 Boarding Registration
+
+The system shall allow the transporter to register boarding events for each student.
+
+### Functional Description
+
+During route execution, the transporter shall mark students as:
+
+- Boarded  
+- Dropped off  
+
+Each event shall generate a timestamped record.
+
+### Stored Data
+
+- Student  
+- Route  
+- Event type (Boarded / Dropped off)  
+- Date and time  
+- Validation status  
+- Recorded by (Transporter)  
+
+### Business Rules
+
+- A boarding event must occur before a drop-off event on the same trip.  
+- The system shall prevent duplicate boarding events for the same student within the same route session.  
+- Each event shall automatically trigger a notification to the associated guardian.  
+
+---
+
+## 6.6.2 Boarding History Consultation
+
+The system shall allow authorized users to consult historical boarding records.
+
+### Functional Capabilities
+
+- Filter by student  
+- Filter by date range  
+- Filter by route  
+- View event timestamps  
+- Export boarding history (optional feature)  
+
+---
+
+## 6.6.3 Real-Time Boarding Status
+
+The system shall provide real-time status visibility for guardians.
+---
+
+# 6.7 Attendance Management
+
+## 6.7.1 Attendance Declaration
+
+The system shall allow guardians to declare whether a student will attend the transportation service on a specific date.
+
+### Functional Description
+
+Guardians shall be able to indicate attendance status for each scheduled transportation day through the mobile application.
+
+### Attendance Options
+
+- Attending  
+- Not Attending  
+
+### Required Data
+
+- Student  
+- Selected date  
+- Attendance status  
+- Timestamp of declaration  
+
+### Business Rules
+
+- Attendance must be declared before a configurable daily cutoff time (e.g., 6:00 AM).  
+- After the cutoff time, attendance status cannot be modified unless authorized by the transporter.  
+- If no attendance is declared, the system shall assume the student is attending by default.  
+- Each declaration shall be stored for historical tracking.  
+
+---
+
+## 6.7.2 Route Impact and Update
+
+The system shall automatically update the route student list based on attendance declarations.
+
+### Functional Behavior
+
+- Students marked as "Not Attending" shall be excluded from the active route list for that date.  
+- The transporter shall be able to view a daily attendance summary before starting the route.  
+- The system shall recalculate the expected passenger count dynamically.  
+
+---
+
+### Status Indicators
+
+- Pending pickup  
+- Boarded  
+- In transit  
+- Arrived  
+
+### Business Rules
+
+- Status updates shall reflect immediately after event registration.  
+- Guardians shall only view the status of their associated students.  
+
+---
+
+
 ### Business Rules
 
 - Maintenance records automatically impact expenses.  
