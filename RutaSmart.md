@@ -528,12 +528,16 @@ Two perspectives shall be available:
 - Transporter View: operational map to execute the route
 - Guardian View: tracking map for visibility and safety
 
+---
+
 ### Required Data
 
 - Active route identifier
 - Vehicle last known location (latitude, longitude, timestamp)
 - Student pickup/drop-off coordinates
 - Current route session status (Not started / In progress / Finished)
+
+---
 
 ### Business Rules
 
