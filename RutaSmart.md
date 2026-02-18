@@ -190,6 +190,82 @@ The system shall require internet connectivity for operation.
 
 
 ---
-## Weekly Meetings
+# Weekly Meetings
 
+## Week 1  
+Student:  
+
+### What did you do last week?
+-
+
+### What are you going to do this week?
+-
+
+### Are there any obstacles in the way?
+-
+
+---
+
+## Week 2  
+Student:  
+
+### What did you do last week?
+-
+
+### What are you going to do this week?
+-
+
+### Are there any obstacles in the way?
+-
+
+---
+
+## Week 3  
+Student:  
+
+### What did you do last week?
+-
+
+### What are you going to do this week?
+-
+
+### Are there any obstacles in the way?
+-
+
+---
+
+## Week 4  
+Student:  
+
+### What did you do last week?
+-
+
+### What are you going to do this week?
+-
+
+### Are there any obstacles in the way?
+-
+
+---
+
+## Week 5  
+Student:  
+
+### What did you do last week?
+-
+
+### What are you going to do this week?
+-
+
+### Are there any obstacles in the way?
+-
+Overall retrospective
+
+## What should we continue doing? 
+-
+
+## What should we start doing? 
+-
+
+## What should we stop doing? 
 
