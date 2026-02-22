@@ -69,31 +69,31 @@ The requirements structure and definition follow the ISO/IEC/IEEE 29148:2011 sta
 ## 2.3 Project documentation:
 This documentation provides the complete definition of the system, including:
 
-Product perspective and system interfaces
-High-level product functions
-User characteristics (transporter and guardian roles)
-System limitations and operational constraints
-Functional requirements (FR01–FR22)
-Usability requirements
-Logical database requirements
-Vehicle management specifications
-Maintenance management processes
-Business rules and data requirements
-The information contained in this documentation is considered part of the system requirements.
+-Product perspective and system interfaces
+-High-level product functions
+-User characteristics (transporter and guardian roles)
+-System limitations and operational constraints
+-Functional requirements (FR01–FR22)
+-Usability requirements
+-Logical database requirements
+-Vehicle management specifications
+-Maintenance management processes
+-Business rules and data requirements
+-The information contained in this documentation is considered part of the system requirements.
 
 ## 2.4 System and technical information:
 The project documentation includes supporting technical information related to:
 
-Mobile application operation (Android/iOS platforms)
-System interaction with transporters and guardians
-Persistent relational database storage
-Notification and alert services
-Real-time system features (interactive map and alerts)
-Communication through internet connectivity
-Hardware requirements based on smartphone devices
-Data management and referential integrity rules
-Vehicle and maintenance data structures
-Financial tracking and billing processes
+-Mobile application operation (Android/iOS platforms)
+-System interaction with transporters and guardians
+-Persistent relational database storage
+-Notification and alert services
+-Real-time system features (interactive map and alerts)
+-Communication through internet connectivity
+-Hardware requirements based on smartphone devices
+-Data management and referential integrity rules
+-Vehicle and maintenance data structures
+-Financial tracking and billing processes
 
 ## 2.3 Additional supporting information:
 At the current stage of development, no formal cost analysis studies or user survey results are defined. Sample input/output formats may be specified in future development stages.
