@@ -63,8 +63,12 @@ The system will provide the following high-level functions:
 ## 2.1 Problem description:
 The system addresses the need to improve the management, monitoring, and control of school transport operations by providing tools for route management, student assignment, boarding and drop-off tracking, billing and payment management, financial tracking, vehicle registration, maintenance management, real-time monitoring, and notification services for transporters and guardians.
 
+---
+
 ## 2.2 Standards and specification framework:
 The requirements structure and definition follow the ISO/IEC/IEEE 29148:2011 standard for Software Requirements Specification, which provides guidelines for defining system and software requirements.
+
+---
 
 ## 2.3 Project documentation:
 This documentation provides the complete definition of the system, including:
@@ -81,6 +85,8 @@ This documentation provides the complete definition of the system, including:
 - Business rules and data requirements
 - The information contained in this documentation is considered part of the system requirements.
 
+--- 
+
 ## 2.4 System and technical information:
 The project documentation includes supporting technical information related to:
 
@@ -94,6 +100,8 @@ The project documentation includes supporting technical information related to:
 - Data management and referential integrity rules
 - Vehicle and maintenance data structures
 - Financial tracking and billing processes
+
+--- 
 
 ## 2.3 Additional supporting information:
 At the current stage of development, no formal cost analysis studies or user survey results are defined. Sample input/output formats may be specified in future development stages.
