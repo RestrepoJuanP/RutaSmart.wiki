@@ -553,7 +553,7 @@ Two perspectives shall be available:
 ---
 # Project Management 
 
-## (Weekly Meetings)
+## Weekly Meetings
 
 ### Week 1  
 Student:  
@@ -582,6 +582,26 @@ Student:
 
 ### Are there any obstacles in the way?
 - None at this stage.
+
+
+## Report Retrospective
+
+### What should we continue to do?
+
+- Using GitHub Issues to track individual tasks works well.
+
+- Defining acceptance criteria before coding prevents scope creep.
+
+### What should we start doing?
+
+- Schedule a mid-sprint check-in (Wednesday) to catch posible blockers earlier.
+
+### What should we stop doing?
+
+- Creating user stories without story points, estimations must be agreed on by the team.
+
+- Waiting until "last minute" to update the wiki, contributions should be made incrementally.
+
 ---
 
 
