@@ -60,13 +60,42 @@ The system will provide the following high-level functions:
 
 # 2. References
 
-# 2.1 Problem description:
-The system addresses the need to improve the management and control of school transportation services by providing tools for route management, student monitoring, financial control, vehicle maintenance tracking, and communication between transport providers and guardians. The system aims to improve safety, efficiency, and service organization.
+## 2.1 Problem description:
+The system addresses the need to improve the management, monitoring, and control of school transport operations by providing tools for route management, student assignment, boarding and drop-off tracking, billing and payment management, financial tracking, vehicle registration, maintenance management, real-time monitoring, and notification services for transporters and guardians.
 
-# 2.2 Standards and specification framework:
+## 2.2 Standards and specification framework:
 The requirements structure and definition follow the ISO/IEC/IEEE 29148:2011 standard for Software Requirements Specification, which provides guidelines for defining system and software requirements.
 
-# 2.3 Additional supporting information:
+## 2.3 Project documentation:
+This documentation provides the complete definition of the system, including:
+
+Product perspective and system interfaces
+High-level product functions
+User characteristics (transporter and guardian roles)
+System limitations and operational constraints
+Functional requirements (FR01–FR22)
+Usability requirements
+Logical database requirements
+Vehicle management specifications
+Maintenance management processes
+Business rules and data requirements
+The information contained in this documentation is considered part of the system requirements.
+
+## 2.4 System and technical information:
+The project documentation includes supporting technical information related to:
+
+Mobile application operation (Android/iOS platforms)
+System interaction with transporters and guardians
+Persistent relational database storage
+Notification and alert services
+Real-time system features (interactive map and alerts)
+Communication through internet connectivity
+Hardware requirements based on smartphone devices
+Data management and referential integrity rules
+Vehicle and maintenance data structures
+Financial tracking and billing processes
+
+## 2.3 Additional supporting information:
 At the current stage of development, no formal cost analysis studies or user survey results are defined. Sample input/output formats may be specified in future development stages.
 
 ---
