@@ -558,15 +558,30 @@ Two perspectives shall be available:
 ### Week 1  
 Student:  
 
+- All team members
+
 ### What did you do last week?
--
+- Reviewed the project brief, set up GitHub repository, and divided initial roles among team members.
 
 ### What are you going to do this week?
--
+- Define the top 10 user stories, create the GitHub Project board with the product backlog, and write the Requirements Specification document.
 
 ### Are there any obstacles in the way?
--
+- None at this stage.
 
+### Week 2  
+Student:  
+
+- All team members
+
+### What did you do last week?
+- Created the GitHub Project board, drafted the top 10 user stories (US-01 to US-10), and started the SRS document.
+
+### What are you going to do this week?
+- Begin Sprint 1 implementation: start testing prototypes of different features discussed on the user stories.
+
+### Are there any obstacles in the way?
+- None at this stage.
 ---
 
 
