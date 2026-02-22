@@ -552,7 +552,6 @@ Two perspectives shall be available:
 
 ---
 # Project Management 
----
 
 ## (Weekly Meetings)
 
