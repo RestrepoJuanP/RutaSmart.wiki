@@ -103,7 +103,7 @@ The project documentation includes supporting technical information related to:
 
 --- 
 
-## 2.3 Additional supporting information:
+## 2.5 Additional supporting information:
 At the current stage of development, no formal cost analysis studies or user survey results are defined. Sample input/output formats may be specified in future development stages.
 
 ---
