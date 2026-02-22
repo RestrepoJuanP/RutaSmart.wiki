@@ -551,9 +551,12 @@ Two perspectives shall be available:
 
 
 ---
-# Weekly Meetings
+# Project Management 
+---
 
-## Week 1  
+## (Weekly Meetings)
+
+### Week 1  
 Student:  
 
 ### What did you do last week?
