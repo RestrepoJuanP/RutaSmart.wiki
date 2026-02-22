@@ -553,6 +553,49 @@ Two perspectives shall be available:
 ---
 # Project Management 
 
+## Top 10 requirements
+
+### US-01
+
+- As a transporter, I want to register my account so I can access the system.
+
+### US-02
+
+- As a transporter, I want to register vehicles so I can manage my fleet.
+
+### US-03
+
+- As a transporter, I want to create routes so I can plan daily operations.
+
+### US-04
+
+- As a transporter, I want to assign students to routes so I can organize boarding.
+
+### US-05
+
+- As a transporter, I want to register boarding events so I can track each student.
+
+### US-06
+
+- As a guardian, I want to receive notifications when my child boards so I stay informed.
+
+### US-07
+
+- As a transporter, I want to generate monthly invoices so I can bill guardians.
+
+### US-08
+
+- As a transporter, I want alerts for expiring vehicle documents so I remain compliant.
+
+### US-09
+
+- As a guardian, I want to see a real-time map so I can track the vehicle's location.
+
+### US-10
+
+- As a transporter, I want a financial dashboard so I can monitor income and expenses.
+
+
 ## Weekly Meetings
 
 ### Week 1  
