@@ -76,15 +76,57 @@ RutaSmart should support variability across contexts such as:
 
 ## 1.2 Product Functions
 
-The system will provide the following high-level functions:
+RutaSmart provides an integrated set of functions to support the operational, administrative, and financial management of school transportation services. The system combines logistics optimization, student management, communication, and vehicle oversight within a unified platform.
 
-- Route management
-- Student registration and assignment
-- Boarding verification
-- Billing and payment management
-- Financial tracking (income and expenses)
-- Vehicle maintenance management
-- Alerts and notifications management
+At a high level, the product includes the following functional capabilities:
+
+### User and Role Management
+- User registration and authentication.
+- Role-based access control (driver, guide, parent/guardian, administrator).
+
+### Student Management
+- Creation, update, deactivation, and listing of student records.
+- Storage of student address and guardian contact information.
+- Status management (active/inactive).
+
+### Daily Attendance Confirmation
+- Daily attendance confirmation by parents/guardians.
+- Visualization of confirmed and non-attending students for drivers.
+- Filtered lists based on attendance status.
+
+### Route Planning and Optimization
+- Automatic ordering of stops based on confirmed students.
+- Calculation of optimized routes using mapping services.
+- Map-based visualization of routes and stops.
+- Navigation support through integrated mapping tools.
+
+### Boarding and Drop-off Verification
+- Registration of student boarding status.
+- Registration of student drop-off status.
+- Visual indicators of student trip progress.
+
+### Notification and Alerts System
+- Daily reminders for attendance confirmation.
+- Operational alerts (e.g., route updates, delays).
+- Maintenance and payment-related notifications.
+- Push notifications for parents and drivers.
+
+### Payments Management (MVP – Manual Registration)
+- Manual registration of payment status per student.
+- Visualization of paid/unpaid status.
+- Payment status filtering.
+
+### Vehicle Maintenance Management
+- Maintenance record registration (type, date, mileage).
+- Maintenance history tracking.
+- Configurable maintenance reminders.
+
+### Financial Tracking (Planned / Iterative)
+- Registration of operational expenses (e.g., fuel, tolls).
+- Monthly income vs. expense summaries.
+- Basic financial reporting visualization.
+
+These functions are designed to operate cohesively, allowing drivers to manage routes, administrative tasks, vehicle maintenance, and communication within a single digital environment tailored specifically for school transportation services.
 
 ---
 
