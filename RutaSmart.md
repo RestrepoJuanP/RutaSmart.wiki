@@ -543,22 +543,72 @@ All usability requirements defined above are measurable and verifiable through u
 
 ---
 
-# 3.3 Logical Database Requirements
+## 3.3 Logical Database Requirements
 
-### DBR01
-The system shall store transporter information.
+The following requirements define the logical data model characteristics of RutaSmart.  
+Each requirement is identified with the prefix **DR** (Database Requirement) and specifies constraints related to data types, access, relationships, integrity, and retention.
 
-### DBR02
-The system shall store student and guardian information.
+---
 
-### DBR03
-The system shall store boarding history records.
+### Data Types and Storage
 
-### DBR04
-The system shall store invoices and payment records.
+**DR01.** The system shall store user information including unique user identifier, name, contact information, authentication credentials, and assigned role.
 
-### DBR05
-The system shall enforce referential integrity between routes and students.
+**DR02.** The system shall store student information including unique student identifier, name, address, guardian contact information, and operational status.
+
+**DR03.** The system shall store attendance records including student identifier, date, and attendance status.
+
+**DR04.** The system shall store vehicle maintenance records including vehicle identifier, maintenance type, date, and mileage.
+
+**DR05.** The system shall store payment records including student identifier, billing period, payment amount, payment date, and payment status.
+
+---
+
+### Frequency of Use
+
+**DR06.** The system shall allow daily read and write operations for attendance records during operational route hours.
+
+**DR07.** The system shall support frequent read operations of student records by drivers during route execution.
+
+---
+
+### Access Capabilities
+
+**DR08.** The system shall restrict access to student records to authorized users based on role.
+
+**DR09.** The system shall allow parents to access only the records associated with their linked student identifiers.
+
+---
+
+### Entities and Relationships
+
+**DR10.** The system shall maintain a relationship between drivers and assigned students.
+
+**DR11.** The system shall maintain a relationship between vehicles and their associated maintenance records.
+
+**DR12.** The system shall maintain a relationship between students and their attendance records.
+
+---
+
+### Integrity Constraints
+
+**DR13.** The system shall ensure that each stored entity has a unique identifier.
+
+**DR14.** The system shall prevent the creation of attendance records for non-existent student identifiers.
+
+**DR15.** The system shall prevent the deletion of a vehicle record if maintenance records are associated with it.
+
+---
+
+### Data Retention
+
+**DR16.** The system shall retain attendance records for a minimum of one operational year.
+
+**DR17.** The system shall retain maintenance and payment records for a minimum of two operational years.
+
+---
+
+All logical database requirements defined above are verifiable through database schema inspection, access control validation, and data lifecycle testing.
 
 ---
 
