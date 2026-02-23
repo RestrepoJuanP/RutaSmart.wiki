@@ -132,15 +132,74 @@ These functions are designed to operate cohesively, allowing drivers to manage r
 
 ## 1.3 User Characteristics
 
-### Transporter
-- Basic technical skills
-- Daily operational usage
-- Responsible for routes, vehicles, and boarding registration
+RutaSmart is designed for multiple stakeholder groups involved in school transportation services. Each group presents different levels of technical expertise, usage patterns, and operational expectations.
 
-### Guardian (Parent)
-- Basic/intermediate technical skills
-- Occasional usage
-- Interested in safety, payments, and notifications
+### Primary Users
+
+#### School Transport Drivers / Small Fleet Owners
+- Typically manage routes manually using paper lists, messaging apps, or spreadsheets.
+- Educational level: secondary education or technical training.
+- Technical expertise: basic to intermediate smartphone usage.
+- Usage context: time-critical environment, especially during morning pickup and afternoon drop-off.
+- Key needs:
+  - Fast access to route information.
+  - Clear student status visualization.
+  - Minimal interaction steps during active routes.
+  - Reliable and simple administrative tools.
+
+Because drivers operate vehicles, the interface must minimize cognitive load and avoid complex interactions while driving.
+
+---
+
+### Secondary Users
+
+#### Guides / Assistants (for larger buses)
+- Support attendance management and student supervision.
+- Technical expertise: basic to intermediate smartphone usage.
+- Usage context: active supervision of children while updating boarding status.
+- Key needs:
+  - Clear and quick marking of boarding/drop-off status.
+  - Simple visual feedback after each action.
+
+---
+
+#### Parents / Guardians
+- Responsible for confirming daily attendance and monitoring service updates.
+- Educational level: varies widely.
+- Technical expertise: ranges from basic to advanced.
+- Usage context: short, quick interactions (e.g., confirming attendance in one or two taps).
+- Key needs:
+  - Clear daily status of their child.
+  - Reliable notifications.
+  - Transparent payment information.
+  - Simple and intuitive interface.
+
+---
+
+### Administrative Users
+
+#### System Administrators
+- Manage user accounts, roles, and configuration settings.
+- Technical expertise: intermediate to advanced.
+- Usage context: web-based administrative tasks.
+- Key needs:
+  - Structured data management tools.
+  - Access control configuration.
+  - Monitoring of system records.
+
+---
+
+### Usability and Accessibility Considerations
+
+Given the diversity of users:
+
+- Interfaces must use clear visual hierarchy and readable typography.
+- Color-coded status indicators must be intuitive and consistent.
+- Actions must require minimal steps.
+- The system should support users with limited technical skills.
+- Interaction design should reduce distractions during operational use.
+
+RutaSmart prioritizes clarity, efficiency, and ease of interaction to accommodate users with varying levels of digital literacy while maintaining operational safety and reliability.
 
 ---
 
