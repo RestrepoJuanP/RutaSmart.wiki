@@ -640,34 +640,87 @@ Two perspectives shall be available:
 
 ## Weekly Meetings
 
-### Week 1  
-Student:  
+## Week 1  
+**Student:**  
+- All team members  
 
-- All team members
+### What are you going to do this week?  
+- Conduct interviews with transport providers.  
+- Research similar technologies and existing solutions in the market.  
 
-### What did you do last week?
-- Reviewed the project brief, set up GitHub repository, and divided initial roles among team members.
+### Are there any obstacles in the way?  
+- None at this stage.  
 
-### What are you going to do this week?
-- Define the top 10 user stories, create the GitHub Project board with the product backlog, and write the Requirements Specification document.
+---
 
-### Are there any obstacles in the way?
-- None at this stage.
+## Week 2  
+**Student:**  
+- All team members  
 
-### Week 2  
-Student:  
+### What did you do last week?  
+- Conducted interviews with transport providers.  
+- Researched similar technologies and existing solutions.  
 
-- All team members
+### What are you going to do this week?  
+- Reviewed the project brief.  
+- Set up the GitHub repository.  
+- Divided initial roles among team members.  
 
-### What did you do last week?
-- Created the GitHub Project board, drafted the top 10 user stories (US-01 to US-10), and started the SRS document.
+### Are there any obstacles in the way?  
+- None at this stage.  
 
-### What are you going to do this week?
-- Begin Sprint 1 implementation: start testing prototypes of different features discussed on the user stories.
+---
 
-### Are there any obstacles in the way?
-- None at this stage.
+## Week 3  
+**Student:**  
+- All team members  
 
+### What did you do last week?  
+- Reviewed the project brief.  
+- Set up the GitHub repository.  
+- Divided initial roles among team members.  
+
+### What are you going to do this week?  
+- Created the GitHub Project board.  
+- Drafted the top 10 user stories (US-01 to US-10).  
+- Started the SRS (Software Requirements Specification) document.  
+
+### Are there any obstacles in the way?  
+- None at this stage.  
+
+---
+
+## Week 4  
+**Student:**  
+- All team members  
+
+### What did you do last week?  
+- Created the GitHub Project board.  
+- Drafted the top 10 user stories.  
+- Started the SRS document.  
+
+### What are you going to do this week?  
+- Conduct mockup testing using Figma and its AI tools.  
+
+### Are there any obstacles in the way?  
+- There were initial disagreements regarding the visual design and overall appearance that the software should have.  
+
+---
+
+## Week 5  
+**Student:**  
+- All team members  
+
+### What did you do last week?  
+- Conducted mockup testing using Figma and its AI tools.  
+
+### What are you going to do this week?  
+- Create requirements diagrams.  
+- Finalize the SRS document.  
+- Produce an explanatory video of the project.  
+
+### Are there any obstacles in the way?  
+- The audio quality of the explanatory video was not optimal due to volume inconsistencies among team members’ recordings.  
 
 ## Report Retrospective
 
