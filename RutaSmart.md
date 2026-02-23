@@ -402,73 +402,110 @@ All information in this section is provided as supporting material and does not,
 
 # 3. Specific Requirements
 
+This section defines the formal functional requirements of RutaSmart.  
+Each requirement in this section is:
+
+- Necessary  
+- Implementation-free (describes *what*, not *how*)  
+- Unambiguous  
+- Consistent  
+- Complete  
+- Singular  
+- Feasible  
+- Traceable to stakeholder needs and backlog items  
+- Verifiable  
+
+All requirements are uniquely identified using the prefix **FR** (Functional Requirement).
+
+---
+
 ## 3.1 Functional Requirements
 
-### FR01
-The system shall allow the registration of transporters.
+### User and Access Management
 
-### FR02
-The system shall allow the registration of vehicles associated with a transporter.
+**FR01.** The system shall allow a driver to create a user account by providing name, phone number, email address, and password.
 
-### FR03
-The system shall allow the creation of routes.
+**FR02.** The system shall authenticate registered users before granting access to protected functionalities.
 
-### FR04
-The system shall allow the assignment of students to a route.
+**FR03.** The system shall assign a role to each user account.
 
-### FR05
-The system shall register student boarding events.
+**FR04.** The system shall restrict access to functionalities based on the user’s assigned role.
 
-### FR06
-The system shall register student drop-off events.
+---
 
-### FR07
-The system shall notify the guardian when a boarding event is recorded.
+### Student Management
 
-### FR08
-The system shall generate monthly invoices for guardians.
+**FR05.** The system shall allow a driver to create a student record including name, address, and guardian contact information.
 
-### FR09
-The system shall record payments associated with an invoice.
+**FR06.** The system shall allow a driver to update a student record.
 
-### FR10
-The system shall allow guardians to consult their account status.
+**FR07.** The system shall allow a driver to deactivate a student record.
 
-### FR11
-The system shall record transporter expenses.
+**FR08.** The system shall display a list of all active students assigned to a driver.
 
-### FR12
-The system shall record transporter income.
+---
 
-### FR13
-The system shall generate alerts for vehicle document expiration.
+### Daily Attendance Confirmation
 
-### FR14
-The system shall allow consultation of vehicle maintenance history.
+**FR09.** The system shall allow a parent to confirm whether a student will use the service for a specific date.
 
-### FR15
-The system shall allow consultation of active routes.
+**FR10.** The system shall store the attendance status of each student for each operational date.
 
-### FR16
-The system shall allow editing of student information.
+**FR11.** The system shall display to the driver a list of students filtered by confirmed attendance status for a specific date.
 
-### FR17
-The system shall allow consultation of boarding history.
+---
 
-### FR18
-The system shall allow manual alert creation.
+### Route Planning and Visualization
 
-### FR19
-The system shall authenticate users using unique credentials.
+**FR12.** The system shall generate a route based on the addresses of students confirmed for a specific date.
 
-### FR20
-The system shall provide a monthly financial summary view.
+**FR13.** The system shall display the generated route on a map interface.
 
-### FR21
-The system shall show an interactive map on real time.
+**FR14.** The system shall display the ordered list of stops included in a generated route.
 
-### FR22
-The system shall provide the user with a clear dashboard that includes the most important information overall.
+**FR15.** The system shall allow the driver to initiate navigation for a generated route.
+
+---
+
+### Boarding and Drop-off Verification
+
+**FR16.** The system shall allow the driver or guide to register that a student has boarded the vehicle.
+
+**FR17.** The system shall allow the driver or guide to register that a student has been dropped off at the destination.
+
+**FR18.** The system shall display the boarding and drop-off status of each student for a specific route.
+
+---
+
+### Payments Management (MVP)
+
+**FR19.** The system shall allow the driver to register the payment status of a student for a defined billing period.
+
+**FR20.** The system shall display the payment status of each student.
+
+---
+
+### Vehicle Maintenance Management
+
+**FR21.** The system shall allow the driver to register a vehicle maintenance record including date, maintenance type, and mileage.
+
+**FR22.** The system shall store historical maintenance records associated with a vehicle.
+
+**FR23.** The system shall generate a maintenance alert when a predefined maintenance condition is reached.
+
+---
+
+### Notifications
+
+**FR24.** The system shall send a notification to parents requesting daily attendance confirmation.
+
+**FR25.** The system shall notify the driver of pending maintenance alerts.
+
+**FR26.** The system shall record notification delivery events.
+
+---
+
+All functional requirements defined above are traceable to stakeholder needs identified in the Product Vision Board and prioritized backlog items.
 
 ---
 
