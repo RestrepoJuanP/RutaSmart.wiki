@@ -300,51 +300,103 @@ These limitations define boundaries within which RutaSmart must be designed and 
 
 # 2. References
 
-## 2.1 Problem description:
-The system addresses the need to improve the management, monitoring, and control of school transport operations by providing tools for route management, student assignment, boarding and drop-off tracking, billing and payment management, financial tracking, vehicle registration, maintenance management, real-time monitoring, and notification services for transporters and guardians.
+This section provides additional supporting information for the Software Requirements Specification (SRS). The items described below serve as contextual material to support understanding, validation, and traceability of the requirements.
+
+Unless explicitly stated, the information contained in this section is **not considered formal requirements**, but rather supporting documentation.
 
 ---
 
-## 2.2 Standards and specification framework:
-The requirements structure and definition follow the ISO/IEC/IEEE 29148:2011 standard for Software Requirements Specification, which provides guidelines for defining system and software requirements.
+## 2.1 Examples of Inputs and Outputs
+
+### Example Inputs
+- Student registration data:
+  - Name
+  - Home address
+  - Guardian contact information
+- Daily attendance confirmation:
+  - Student ID
+  - Date
+  - Attendance status (Confirmed / Not Attending)
+- Maintenance record:
+  - Vehicle ID
+  - Maintenance type
+  - Date
+  - Mileage
+- Payment record:
+  - Student ID
+  - Payment date
+  - Amount
+  - Status
+
+### Example Outputs
+- Optimized route displayed on a map with ordered stops.
+- Filtered list of students based on daily confirmation.
+- Monthly payment status report.
+- Maintenance alert notification.
+- Summary of monthly income vs. expenses.
+
+These examples illustrate expected system behavior but do not constitute requirements by themselves. Formal requirements are defined in Section 3.
 
 ---
 
-## 2.3 Project documentation:
-This documentation provides the complete definition of the system, including:
+## 2.2 Supporting and Background Information
 
-- Product perspective and system interfaces
-- High-level product functions
-- User characteristics (transporter and guardian roles)
-- System limitations and operational constraints
-- Functional requirements (FR01–FR22)
-- Usability requirements
-- Logical database requirements
-- Vehicle management specifications
-- Maintenance management processes
-- Business rules and data requirements
-- The information contained in this documentation is considered part of the system requirements.
+The following documents and artifacts were used as input for defining this SRS:
 
---- 
+- Product Vision Board.
+- Prioritized Product Backlog (MoSCoW method).
+- MVP prototype and interface mockups.
+- System block diagram.
+- Business objectives and adoption goals.
 
-## 2.4 System and technical information:
-The project documentation includes supporting technical information related to:
+These materials provide strategic and operational context and are used for traceability purposes.
 
-- Mobile application operation (Android/iOS platforms)
-- System interaction with transporters and guardians
-- Persistent relational database storage
-- Notification and alert services
-- Real-time system features (interactive map and alerts)
-- Communication through internet connectivity
-- Hardware requirements based on smartphone devices
-- Data management and referential integrity rules
-- Vehicle and maintenance data structures
-- Financial tracking and billing processes
+---
 
---- 
+## 2.3 Description of the Problems to be Solved
 
-## 2.5 Additional supporting information:
-At the current stage of development, no formal cost analysis studies or user survey results are defined. Sample input/output formats may be specified in future development stages.
+RutaSmart addresses the following identified problems in school transportation services:
+
+- Inefficient manual route planning that does not adapt to daily attendance changes.
+- Paper-based administrative management of payments and service records.
+- Lack of preventive vehicle maintenance tracking.
+- Limited visibility of operational expenses and profitability.
+- Inefficient communication between drivers and parents.
+
+The software aims to digitalize and integrate these processes into a centralized platform.
+
+---
+
+## 2.4 Cost Considerations (Contextual Information)
+
+The system is designed to reduce operational costs for drivers by:
+
+- Reducing fuel consumption through route optimization.
+- Reducing paper usage through digital records.
+- Preventing costly vehicle repairs via maintenance alerts.
+
+No formal cost analysis study is included in this SRS. Cost reduction objectives are considered business goals and not enforceable software requirements unless explicitly defined in Section 3.
+
+---
+
+## 2.5 Special Packaging and Security Instructions
+
+At this stage:
+
+- No special export restrictions are identified.
+- Source code will be managed in a version-controlled repository (GitHub).
+- Deployment is expected to follow secure cloud hosting practices.
+- Communication between client and backend must use secure protocols (e.g., HTTPS).
+
+Unless explicitly defined in Section 3 as constraints, these practices are considered operational guidelines and not standalone requirements.
+
+---
+
+## 2.6 Inclusion Statement
+
+Only the requirements defined in Section 3 (Specific Requirements) are considered binding and verifiable software requirements.
+
+All information in this section is provided as supporting material and does not, by itself, constitute mandatory requirements unless explicitly referenced in Section 3.
 
 ---
 
