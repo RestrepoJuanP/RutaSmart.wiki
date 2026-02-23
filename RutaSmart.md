@@ -591,7 +591,7 @@ Two perspectives shall be available:
 
 # 7. Video
 
-
+[Project Explanation Video](https://youtu.be/-Zv2KQbAlSs?si=titOZXKUJkxCe1b9)
 ---
 # Project Management 
 
