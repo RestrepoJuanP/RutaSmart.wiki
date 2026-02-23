@@ -205,10 +205,96 @@ RutaSmart prioritizes clarity, efficiency, and ease of interaction to accommodat
 
 ## 1.4 Limitations
 
-- The system shall operate exclusively on mobile devices.
-- Internet connectivity is required.
-- The system must comply with personal data protection regulations.
-- The project must operate within academic development constraints.
+RutaSmart is subject to technical, regulatory, operational, and security constraints that limit design and implementation options.
+
+### Regulatory Policies
+
+- The system handles personal data of minors (students) and guardians.
+- Data processing must comply with applicable data protection and privacy regulations.
+- Location-related data must be managed with appropriate consent and access control.
+
+---
+
+### Hardware Limitations
+
+- The system depends on mobile devices (Android/iOS) with GPS capabilities.
+- Performance may vary on low-end or older smartphones.
+- GPS accuracy may be affected by environmental factors (urban density, signal interference).
+- Battery consumption may increase due to map usage and notifications.
+
+---
+
+### Interfaces to Other Applications
+
+- Route optimization and geocoding depend on third-party Maps API services.
+- Notification delivery depends on external push notification providers.
+- Future payment gateway integration may introduce additional regulatory and technical constraints.
+
+Service disruptions in third-party systems may impact RutaSmart functionality.
+
+---
+
+### Parallel Operation
+
+- The system must support concurrent access by multiple users (drivers, parents, administrators).
+- Peak usage periods (morning and afternoon routes) may increase system load.
+- Performance depends on backend scalability and network conditions.
+
+---
+
+### Audit Functions
+
+- The system must store historical records of:
+  - Attendance confirmations.
+  - Payment registrations.
+  - Maintenance logs.
+- Data integrity must be preserved to allow traceability and operational review.
+
+---
+
+### Control Functions
+
+- Role-based access control restricts access to sensitive information.
+- Parents may only access their own child’s information.
+- Drivers may only access students assigned to their routes.
+- Administrative users have elevated configuration permissions.
+
+---
+
+### Quality Requirements
+
+- The system must provide reliable route information.
+- Notifications should be delivered within acceptable operational timeframes.
+- Data persistence must prevent accidental loss of operational records.
+- System availability is especially critical during peak route hours.
+
+---
+
+### Criticality of the Application
+
+- While RutaSmart is not a life-critical system, it supports transportation of minors.
+- Operational errors (e.g., incorrect attendance status) may impact safety and trust.
+- Therefore, reliability and data consistency are essential.
+
+---
+
+### Safety and Security Considerations
+
+- Authentication mechanisms are required to prevent unauthorized access.
+- Sensitive data must be transmitted using secure communication protocols.
+- The interface must minimize driver distraction during route execution.
+- Boarding and drop-off verification must be clear to reduce operational mistakes.
+
+---
+
+### Physical and Mental Considerations
+
+- Drivers operate vehicles while interacting with the system; therefore:
+  - Interactions must be simple and limited during active driving.
+  - Visual elements must be clearly distinguishable.
+- The system should reduce cognitive load by presenting only relevant information at each stage of operation.
+
+These limitations define boundaries within which RutaSmart must be designed and implemented.
 
 ---
 
