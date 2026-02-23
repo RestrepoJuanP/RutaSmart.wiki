@@ -509,22 +509,37 @@ All functional requirements defined above are traceable to stakeholder needs ide
 
 ---
 
-# 3.2 Usability Requirements
+## 3.2 Usability Requirements
 
-### UR01
-The system shall allow boarding registration in less than 10 seconds.
+The following usability requirements define measurable criteria related to effectiveness, efficiency, and user satisfaction within specific contexts of use. Each requirement is uniquely identified using the prefix **UR** (Usability Requirement).
 
-### UR02
-The system shall allow the transporter to register the complete boarding process of a route with up to 20 students in a maximum time of 3 minutes under normal operating conditions.
+---
 
-### UR03
-At least 95% of guardians shall correctly understand the student status (boarded, in transit, arrived) without prior training, validated through usability testing.
+### Effectiveness
 
-### UR04
-The system shall provide navigation using a bottom navigation bar.
+**UR01.** The system shall enable a parent to confirm a student’s daily attendance in no more than three user interactions from the main screen.
 
-### UR05
-The system shall maintain visual consistency across all screens.
+**UR02.** The system shall allow a driver to access the list of confirmed students for a specific date in no more than three user interactions after authentication.
+
+---
+
+### Efficiency
+
+**UR03.** The system shall display the generated route on the map within five seconds after the driver requests route generation, under normal network conditions.
+
+**UR04.** The system shall register a boarding or drop-off action and update the student’s status on the screen within two seconds after user confirmation.
+
+---
+
+### Satisfaction and Learnability
+
+**UR05.** The system shall present status information (attendance, payment, maintenance) using consistent visual indicators across all relevant interfaces.
+
+**UR06.** The system shall provide immediate visual feedback after a user action that modifies operational data (e.g., attendance confirmation, boarding registration, payment status update).
+
+---
+
+All usability requirements defined above are measurable and verifiable through usability testing and performance observation in real operational contexts.
 
 ---
 
