@@ -612,19 +612,56 @@ All logical database requirements defined above are verifiable through database 
 
 ---
 
-# 3.4 Constraints
+## 3.4 Constraints
 
-### C01
-The system shall be developed as a mobile application.
+The following constraints limit the design and implementation options of RutaSmart due to external standards, regulatory requirements, and project limitations.  
+Each constraint is identified with the prefix **CR** (Constraint Requirement).
 
-### C02
-The system shall comply with personal data protection regulations.
+---
 
-### C03
-The system shall use persistent data storage.
+### Regulatory and Legal Constraints
 
-### C04
-The system shall require internet connectivity for operation.
+**CR01.** The system shall comply with applicable data protection and privacy regulations related to the processing of personal data of minors and guardians.
+
+**CR02.** The system shall restrict access to personal and location-related data according to defined user roles.
+
+---
+
+### Technology Constraints
+
+**CR03.** The system shall operate on mobile devices running supported Android or iOS versions.
+
+**CR04.** The system shall rely on an external Maps API service for geocoding and route visualization.
+
+**CR05.** The system shall use secure communication protocols for data transmission between client applications and backend services.
+
+---
+
+### Project Scope Constraints
+
+**CR06.** The initial version (MVP) shall include manual payment registration and shall not include integrated electronic payment processing.
+
+**CR07.** The initial version (MVP) shall support one primary route per driver per operational schedule (e.g., morning and afternoon).
+
+---
+
+### Operational Constraints
+
+**CR08.** The system shall require internet connectivity to generate routes and synchronize attendance data.
+
+**CR09.** The system shall support concurrent access by multiple users during peak operational periods.
+
+---
+
+### Security Constraints
+
+**CR10.** The system shall require user authentication before granting access to protected system functionalities.
+
+**CR11.** The system shall enforce role-based authorization for access to operational and administrative data.
+
+---
+
+These constraints define mandatory boundaries for the system architecture and implementation and must be considered during design and development phases.
 
 ---
 
