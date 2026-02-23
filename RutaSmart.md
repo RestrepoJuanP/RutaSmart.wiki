@@ -4,20 +4,75 @@
 
 ## 1.1 Product Perspective
 
-The RutaSmart System is a mobile application designed to manage school transport operations.
+RutaSmart is a digital platform for **school transportation management**. It modernizes and optimizes daily operations for **school transport drivers and small fleet owners**, reducing reliance on manual planning and paper-based administration.
 
-The system interacts with:
+At a high level, RutaSmart consists of **client applications** (Driver App, Parents App/Portal, and an Administrative Web Panel) that communicate with a centralized **RutaSmart Backend API**. The backend integrates with external services for **maps (geocoding/routing/navigation)** and **notifications**, and persists operational data in a **cloud database**.
 
-- Mobile users (Transporter and Guardian)
-- Persistent database storage
-- Notification services
+### Relationship to other systems (ecosystem context)
 
-### Interfaces
+RutaSmart depends on third-party services to deliver core capabilities:
 
-- **User Interface:** Mobile application (Android / iOS)
-- **Software Interface:** Relational database system
-- **Communication Interface:** Internet connection required
-- **Hardware Interface:** Mobile devices (smartphones)
+- **Maps API (External Service):** Provides address geocoding and route calculation/optimization support, enabling map-based route visualization and navigation.
+- **Notification Service (External Service):** Sends push notifications/reminders to support attendance confirmations, alerts, and operational communication.
+- **Cloud Database:** Stores user accounts, roles, student records, attendance confirmations, payments status, maintenance logs, and notifications.
+
+> **Future integration:** A **Payment Gateway** may be incorporated in later versions to support online payments.
+
+### Major elements (high-level block diagram)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/16155b53-4350-485c-97d1-f40a8ce4ad6d" />
+
+### Block Diagram more specific in the Backend (White Style)
+<img width="1600" height="977" alt="image" src="https://github.com/user-attachments/assets/b47c0799-6021-415b-b3ce-e81a33d2ff19" />
+
+### Block Diagram more specific in the Backend (Black Style)
+<img width="1312" height="688" alt="image" src="https://github.com/user-attachments/assets/8466f459-6147-4d0d-b86c-a3bb6dcb43fd" />
+
+### Interfaces and operating constraints
+
+#### a) System interfaces
+- **Client Apps → Backend API:** All user actions (registration, authentication, student management, attendance confirmation, route requests) are sent to the backend.
+- **Backend API → Cloud Database:** CRUD operations and persistence for system entities.
+- **Backend API → Maps API:** Used for **geocoding** (address → coordinates) and **routing/navigation** (route calculation and map display).
+- **Backend API → Notification Service:** Used for daily reminders, alerts, and push notifications.
+
+#### b) User interfaces
+- **Driver Mobile App:** Route planning/visualization, student management, attendance-based filtered lists, and operational alerts.
+- **Parents App / Portal:** Receives reminders and confirms daily attendance; receives route/arrival-related notifications when enabled.
+- **Administrative Web Panel:** Role management and administrative configuration.
+
+#### c) Hardware interfaces
+- **Mobile devices** (Android/iOS) for driver and parent usage.
+- **GPS/location services** from the mobile device for navigation and proximity-triggered notifications (when enabled).
+- **Web browser** for administrative functions.
+
+#### d) Software interfaces
+- **Maps Provider SDK/API** (e.g., Google Maps / Mapbox) for mapping and routing functions.
+- **Push Notifications Provider** (platform push services or third-party notification service).
+- Optional: external identity services (if used for authentication in future).
+
+#### e) Communications interfaces
+- Internet connectivity (Wi-Fi/mobile data) is required for:
+  - syncing attendance confirmations
+  - calculating and retrieving routes
+  - delivering notifications
+  - updating records in real time
+
+#### f) Memory
+- Client apps may cache essential information (e.g., student list, last planned route) to reduce repeated requests and improve usability.
+- The backend stores operational records in a cloud database with defined retention and integrity policies (detailed in database requirements).
+
+#### g) Operations
+- Daily operation depends on:
+  - parents confirming attendance (or driver updating attendance status when applicable)
+  - backend generating an optimized route based on confirmed students
+  - notifications delivering reminders and alerts during peak route times (morning/afternoon)
+
+#### h) Site adaptation requirements
+RutaSmart should support variability across contexts such as:
+- different city/region address formats (affecting geocoding quality)
+- different route schedules (morning/afternoon, multiple routes)
+- multiple vehicles and varying capacities per driver/fleet
+- configurable notification preferences depending on stakeholder needs
 
 ---
 
