@@ -728,15 +728,17 @@ Two perspectives shall be available:
 
 - Using GitHub Issues to track individual tasks works well.
 
-- Defining acceptance criteria before coding prevents scope creep.
+- Defining acceptance criteria before coding.
 
 ### What should we start doing?
 
-- Schedule a mid-sprint check-in (Wednesday) to catch posible blockers earlier.
+- Clearly defining and distributing the main functionalities among team members, along with their corresponding code implementation.
+
+- Improving team communication during the development and planning of the project.
 
 ### What should we stop doing?
 
-- Creating user stories without story points, estimations must be agreed on by the team.
+- Making progress on tasks without informing the other team members.
 
 - Waiting until "last minute" to update the wiki, contributions should be made incrementally.
 
