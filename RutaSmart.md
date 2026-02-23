@@ -671,154 +671,170 @@ These constraints define mandatory boundaries for the system architecture and im
 
 ---
 
-# 5. Project Management 
+# 5. Project Management
 
-## Top 10 requirements
-
-### US-01
-
-- As a transporter, I want to register my account so I can access the system.
-
-### US-02
-
-- As a transporter, I want to register vehicles so I can manage my fleet.
-
-### US-03
-
-- As a transporter, I want to create routes so I can plan daily operations.
-
-### US-04
-
-- As a transporter, I want to assign students to routes so I can organize boarding.
-
-### US-05
-
-- As a transporter, I want to register boarding events so I can track each student.
-
-### US-06
-
-- As a guardian, I want to receive notifications when my child boards so I stay informed.
-
-### US-07
-
-- As a transporter, I want to generate monthly invoices so I can bill guardians.
-
-### US-08
-
-- As a transporter, I want alerts for expiring vehicle documents so I remain compliant.
-
-### US-09
-
-- As a guardian, I want to see a real-time map so I can track the vehicle's location.
-
-### US-10
-
-- As a transporter, I want a financial dashboard so I can monitor income and expenses.
-
-
-## Weekly Meetings
-
-## Week 1  
-**Student:**  
-- All team members  
-
-### What are you going to do this week?  
-- Conduct interviews with transport providers.  
-- Research similar technologies and existing solutions in the market.  
-
-### Are there any obstacles in the way?  
-- None at this stage.  
+This section describes how RutaSmart is managed throughout its development lifecycle, including requirement tracking, weekly progress monitoring, retrospective analysis, and class deliverables documentation.
 
 ---
 
-## Week 2  
-**Student:**  
-- All team members  
+## 5.1 GitHub Project and Top 10 Requirements
 
-### What did you do last week?  
-- Conducted interviews with transport providers.  
-- Researched similar technologies and existing solutions.  
+The project is managed using a GitHub repository and a GitHub Project Board (Kanban format) to track progress, issues, and requirement implementation.
 
-### What are you going to do this week?  
-- Reviewed the project brief.  
-- Set up the GitHub repository.  
-- Divided initial roles among team members.  
+The following represent the **Top 10 prioritized requirements** aligned with the MVP scope and SRS functional requirements:
 
-### Are there any obstacles in the way?  
-- None at this stage.  
+### TR-01 (Linked to FR01)
+**User Account Creation**  
+The system shall allow a driver to register and create an account.
 
----
+### TR-02 (Linked to FR02)
+**User Authentication**  
+The system shall authenticate registered users before granting access.
 
-## Week 3  
-**Student:**  
-- All team members  
+### TR-03 (Linked to FR05)  
+**Student Registration**  
+The system shall allow a driver to create student records.
 
-### What did you do last week?  
-- Reviewed the project brief.  
-- Set up the GitHub repository.  
-- Divided initial roles among team members.  
+### TR-04 (Linked to FR09)  
+**Daily Attendance Confirmation**  
+The system shall allow parents to confirm daily student attendance.
 
-### What are you going to do this week?  
-- Created the GitHub Project board.  
-- Drafted the top 10 user stories (US-01 to US-10).  
-- Started the SRS (Software Requirements Specification) document.  
+### TR-05 (Linked to FR11)  
+**Confirmed Students View**  
+The system shall allow drivers to view students filtered by attendance status.
 
-### Are there any obstacles in the way?  
-- None at this stage.  
+### TR-06 (Linked to FR12)  
+**Route Generation**  
+The system shall generate routes based on confirmed students.
 
----
+### TR-07 (Linked to FR13)  
+**Route Visualization**  
+The system shall display generated routes on a map interface.
 
-## Week 4  
-**Student:**  
-- All team members  
+### TR-08 (Linked to FR16)  
+**Boarding Registration**  
+The system shall allow drivers to register boarding events.
 
-### What did you do last week?  
-- Created the GitHub Project board.  
-- Drafted the top 10 user stories.  
-- Started the SRS document.  
+### TR-09 (Linked to FR19)  
+**Manual Payment Registration**  
+The system shall allow drivers to register student payment status.
 
-### What are you going to do this week?  
-- Conduct mockup testing using Figma and its AI tools.  
+### TR-10 (Linked to FR21)  
+**Maintenance Record Registration**  
+The system shall allow drivers to register vehicle maintenance records.
 
-### Are there any obstacles in the way?  
-- There were initial disagreements regarding the visual design and overall appearance that the software should have.  
+These requirements are tracked as GitHub Issues and linked to development tasks and commits to ensure traceability.
 
 ---
 
-## Week 5  
-**Student:**  
-- All team members  
+## 5.2 Weekly Meetings Log
 
-### What did you do last week?  
-- Conducted mockup testing using Figma and its AI tools.  
+Weekly meetings are conducted to ensure alignment, task distribution, and progress tracking. Each team member answers:
 
-### What are you going to do this week?  
-- Create requirements diagrams.  
-- Finalize the SRS document.  
-- Produce an explanatory video of the project.  
+- What did I do last week?
+- What will I do this week?
+- Are there any obstacles?
 
-### Are there any obstacles in the way?  
-- The audio quality of the explanatory video was not optimal due to volume inconsistencies among team members’ recordings.  
+---
 
-## Report Retrospective
+### Week 1
 
-### What should we continue to do?
+**Activities**
+- Conducted interviews with school transport providers.
+- Identified operational pain points and inefficiencies.
+- Validated the initial problem statement.
 
-- Using GitHub Issues to track individual tasks works well.
+**Obstacles**
+- None identified.
 
-- Defining acceptance criteria before coding.
+---
+
+### Week 2
+
+**Completed**
+- Market and competitor research.
+- Defined high-level system scope.
+- Created GitHub repository and initial structure.
+
+**Next Steps**
+- Role distribution among team members.
+- Initial backlog creation.
+
+**Obstacles**
+- None identified.
+
+---
+
+### Week 3
+
+**Completed**
+- Created GitHub Project Board.
+- Defined and prioritized Top 10 requirements.
+- Started drafting the SRS document.
+
+**Next Steps**
+- Continue SRS development.
+- Define system architecture and block diagram.
+
+**Obstacles**
+- None identified.
+
+---
+
+### Week 4
+
+**Completed**
+- Developed UI mockups using Figma.
+- Refined dashboard and route visualization concepts.
+- Continued SRS documentation.
+
+**Next Steps**
+- Validate usability flows.
+- Align UI design with functional requirements.
+
+**Obstacles**
+- Initial disagreements regarding visual design direction were resolved through team discussion and consensus.
+
+---
+
+### Week 5
+
+**Completed**
+- Finalized functional requirements.
+- Developed requirements diagrams.
+- Recorded explanatory project video.
+
+**Next Steps**
+- Review and refine documentation.
+- Improve presentation quality.
+
+**Obstacles**
+- Audio inconsistencies in the video recording required re-editing for clarity.
+
+---
+
+## 5.3 Sprint Retrospective
+
+At the end of the development cycle, the team conducted a retrospective analysis.
+
+### What should we continue doing?
+
+- Using GitHub Issues for clear task tracking.
+- Defining acceptance criteria before implementation.
+- Maintaining version control discipline.
+- Conducting structured weekly meetings.
 
 ### What should we start doing?
 
-- Clearly defining and distributing the main functionalities among team members, along with their corresponding code implementation.
-
-- Improving team communication during the development and planning of the project.
+- Assigning clear ownership of each major module (Routes, Finance, Maintenance).
+- Improving early alignment on UI/UX decisions.
+- Increasing intermediate documentation updates instead of batching changes.
 
 ### What should we stop doing?
 
-- Making progress on tasks without informing the other team members.
-
-- Waiting until "last minute" to update the wiki, contributions should be made incrementally.
+- Advancing tasks without notifying the team.
+- Delaying documentation updates.
+- Leaving integration tasks for the final stages.
 
 ---
 
