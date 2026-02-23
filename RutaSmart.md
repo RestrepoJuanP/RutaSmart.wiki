@@ -1,5 +1,3 @@
-
-
 # 1. Introduction
 
 ## 1.1 Product Perspective
@@ -19,13 +17,13 @@ RutaSmart depends on third-party services to deliver core capabilities:
 > **Future integration:** A **Payment Gateway** may be incorporated in later versions to support online payments.
 
 ### Major elements (high-level block diagram)
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/16155b53-4350-485c-97d1-f40a8ce4ad6d" />
+<img width="1000" height="650" alt="image" src="https://github.com/user-attachments/assets/16155b53-4350-485c-97d1-f40a8ce4ad6d" />
 
 ### Block Diagram more specific in the Backend (White Style)
-<img width="1600" height="977" alt="image" src="https://github.com/user-attachments/assets/b47c0799-6021-415b-b3ce-e81a33d2ff19" />
+<img width="1000" height="650" alt="image" src="https://github.com/user-attachments/assets/b47c0799-6021-415b-b3ce-e81a33d2ff19" />
 
 ### Block Diagram more specific in the Backend (Black Style)
-<img width="1312" height="688" alt="image" src="https://github.com/user-attachments/assets/8466f459-6147-4d0d-b86c-a3bb6dcb43fd" />
+<img width="1000" height="650" alt="image" src="https://github.com/user-attachments/assets/8466f459-6147-4d0d-b86c-a3bb6dcb43fd" />
 
 ### Interfaces and operating constraints
 
