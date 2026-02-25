@@ -483,15 +483,17 @@ All requirements are uniquely identified using the prefix **FR** (Functional Req
 
 **FR20.** The system shall display the payment status of each student.
 
+**FR21.** The system shall allow the management/registration of expenses.
+
 ---
 
 ### Vehicle Maintenance Management
 
-**FR21.** The system shall allow the driver to register a vehicle maintenance record including date, maintenance type, and mileage.
+**FR22.** The system shall allow the driver to register a vehicle maintenance record including date, maintenance type, and mileage.
 
-**FR22.** The system shall store historical maintenance records associated with a vehicle.
+**FR23.** The system shall store historical maintenance records associated with a vehicle.
 
-**FR23.** The system shall generate a maintenance alert when a predefined maintenance condition is reached.
+**FR24.** The system shall generate a maintenance alert when a predefined maintenance condition is reached.
 
 ---
 
