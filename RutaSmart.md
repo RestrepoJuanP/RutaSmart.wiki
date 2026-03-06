@@ -423,13 +423,97 @@ All requirements are uniquely identified using the prefix **FR** (Functional Req
 
 ### User and Access Management
 
-**FR01.** The system shall allow a driver to create a user account by providing name, phone number, email address, and password.
+**FR01.** As a driver, I want to create an account by entering my personal and contact information, so that I can access the RutaSmart platform and use its protected features.
 
-**FR02.** The system shall authenticate registered users before granting access to protected functionalities.
+Feature: Driver account registration
 
-**FR03.** The system shall assign a role to each user account.
+  Scenario: Successful driver registration with valid data
+    Given the driver is on the registration page
+    When the driver enters a valid full name, phone number, email address, and password
+    And submits the registration form
+    Then the system shall create a new user account
+    And assign the role "DRIVER" to the account
+    And store the account information in the database
 
-**FR04.** The system shall restrict access to functionalities based on the user’s assigned role.
+  Scenario: Registration fails when required fields are missing
+    Given the driver is on the registration page
+    When the driver submits the form with one or more required fields empty
+    Then the system shall not create the account
+    And the system shall display validation errors for the missing fields
+
+  Scenario: Registration fails when the email is already registered
+    Given an account already exists with the same email address
+    When the driver submits the registration form using that email
+    Then the system shall not create a new account
+    And the system shall display an error indicating that the email is already in use
+
+**FR02.** As a registered user, I want to log in with my credentials, so that I can access the protected functionalities of the system according to my role.
+
+Feature: User authentication
+
+  Scenario: Registered user logs in successfully with valid credentials
+    Given a registered user exists in the system
+    When the user enters a valid email and password
+    And submits the login form
+    Then the system shall authenticate the user
+    And grant access to protected functionalities
+
+  Scenario: Login fails with invalid password
+    Given a registered user exists in the system
+    When the user enters a valid email and an invalid password
+    And submits the login form
+    Then the system shall deny access
+    And the system shall display an authentication error message
+
+  Scenario: Unauthenticated user tries to access a protected page
+    Given the user is not logged in
+    When the user attempts to access a protected functionality
+    Then the system shall deny access to that functionality
+    And redirect the user to the login page
+
+**FR03.** As the system, I want to assign a role to each user account, so that the application can determine which interface and permissions each user should receive.
+
+Feature: Role assignment
+
+  Scenario: Role is assigned when a driver account is created
+    Given a new driver completes the registration process successfully
+    When the account is created
+    Then the system shall assign the role "DRIVER" to the user account
+    And save the assigned role in the database
+
+  Scenario: Role is assigned when a family account is created
+    Given a new parent or student family user completes the registration process successfully
+    When the account is created
+    Then the system shall assign the role "FAMILY" to the user account
+    And save the assigned role in the database
+
+  Scenario: User account cannot exist without a role
+    Given a registration request is submitted
+    When the system validates the new user account data
+    Then the system shall require a valid role value
+    And the system shall reject the creation of the account if no valid role is assigned
+
+**FR04.** As a registered user, I want to access only the functionalities allowed for my role, so that I only see the screens and actions relevant to me.
+
+Feature: Role-based access control
+
+  Scenario: Driver accesses driver-specific functionality
+    Given a logged-in user has the role "DRIVER"
+    When the user accesses the driver dashboard
+    Then the system shall allow access
+    And display driver-specific screens and functionalities
+
+  Scenario: Family user accesses family-specific functionality
+    Given a logged-in user has the role "FAMILY"
+    When the user accesses the family dashboard
+    Then the system shall allow access
+    And display family-specific screens and functionalities
+
+  Scenario: User is blocked from accessing functionality outside their role
+    Given a logged-in user has the role "FAMILY"
+    When the user attempts to access a driver-only functionality
+    Then the system shall deny access
+    And the system shall show an authorization error or redirect the user to an allowed page
 
 ---
 
@@ -554,7 +638,28 @@ Each requirement is identified with the prefix **DR** (Database Requirement) and
 
 ### Data Types and Storage
 
-**DR01.** The system shall store user information including unique user identifier, name, contact information, authentication credentials, and assigned role.
+**DR01.** As the system, I want to store user information including identifier, personal data, credentials, and assigned role, so that user accounts can be managed securely and consistently.
+
+Feature: User data storage
+
+  Scenario: User data is stored after successful registration
+    Given a user completes registration successfully
+    When the system creates the account
+    Then the system shall store a unique user identifier
+    And store the user's name, contact information, authentication credentials, and assigned role
+    And persist the data in the database
+
+  Scenario: Each user record has a unique identifier
+    Given multiple users are registered in the system
+    When their records are stored in the database
+    Then each user record shall have a unique identifier
+    And no two users shall share the same identifier
+
+  Scenario: User role is stored as part of the user record
+    Given a new user account is created
+    When the system saves the user information
+    Then the assigned role shall be stored with the user record
+    And the role value shall be available for authorization decisions
 
 **DR02.** The system shall store student information including unique student identifier, name, address, guardian contact information, and operational status.
 
