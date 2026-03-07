@@ -583,11 +583,11 @@ Feature: Role-based access control
 
 ### Notifications
 
-**FR24.** The system shall send a notification to parents requesting daily attendance confirmation.
+**FR25.** The system shall send a notification to parents requesting daily attendance confirmation.
 
-**FR25.** The system shall notify the driver of pending maintenance alerts.
+**FR26.** The system shall notify the driver of pending maintenance alerts.
 
-**FR26.** The system shall record notification delivery events.
+**FR27.** The system shall record notification delivery events.
 
 ---
 
@@ -826,7 +826,7 @@ The system shall allow drivers to register boarding events.
 **Manual Payment Registration**  
 The system shall allow drivers to register student payment status.
 
-### TR-10 (Linked to FR21)  
+### TR-10 (Linked to FR22)  
 **Maintenance Record Registration**  
 The system shall allow drivers to register vehicle maintenance records.
 
