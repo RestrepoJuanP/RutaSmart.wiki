@@ -230,7 +230,7 @@ Key integration aspects include:
 
 This structure ensures modularity, scalability, and clear separation of responsibilities across the system.
 
-# Relational Database Diagram
+# 1.3. Relational Database Diagram
 
 <img width="1404" height="874" alt="rutasmart_rds (2)" src="https://github.com/user-attachments/assets/6c6c36a3-a679-4779-b436-e73e398b52e5" />
 
