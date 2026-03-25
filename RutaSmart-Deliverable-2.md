@@ -129,7 +129,7 @@ This organization highlights integration and makes it easier to explain the arch
 
 The proposed deployment diagram is consistent with the architecture defined in the first deliverable and with the scope of the current MVP. It shows how client devices, backend services, the database, and planned external integrations collaborate to support RutaSmart’s core capabilities. It also clearly distinguishes between elements already present in the integrated codebase and services that remain planned or future-oriented.
 
-## 1.1. Component Diagram
+## 1.2. Component Diagram
 
 
 ## Overview
