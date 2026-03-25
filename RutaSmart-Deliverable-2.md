@@ -131,18 +131,26 @@ The proposed deployment diagram is consistent with the architecture defined in t
 
 ## 1.2. Component Diagram
 
-
 ## Overview
 
 The following component diagram represents the architectural decomposition of the RutaSmart system into its main software modules and their dependency relationships. The diagram focuses on the implementation view of the system, highlighting how different components interact with each other and with external services.
 
 The system is organized into logical packages, including client applications, core backend services, financial and operational management, communication services, and external integrations.
 
-<img width="3152" height="647" alt="Diagramap1componentes drawio" src="https://github.com/user-attachments/assets/7b47de83-7173-4aad-a826-93f2a484cabe" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/7b47de83-7173-4aad-a826-93f2a484cabe">
+    <img
+      alt="RutaSmart Component Diagram"
+      src="https://github.com/user-attachments/assets/7b47de83-7173-4aad-a826-93f2a484cabe"
+      width="100%" />
+  </a>
+</p>
 
+<p align="center">
+  <sub>Click the diagram to view it in full size.</sub>
+</p>
 
 ---
-
 ## Client Applications
 
 ### Driver Mobile App
