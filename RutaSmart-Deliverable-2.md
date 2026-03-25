@@ -228,4 +228,61 @@ Key integration aspects include:
 - Financial Summary Component depends on both Payments and Expense Tracking components.
 - Multiple backend components depend on the Cloud Database for data persistence.
 
-This structure ensures modularity, scalability, and clear separation of responsibilities across the system.
+This structure ensures modular
+
+# Relational Database Diagram
+
+<img width="1404" height="874" alt="rutasmart_rds (2)" src="https://github.com/user-attachments/assets/6c6c36a3-a679-4779-b436-e73e398b52e5" />
+ity, scalability, and clear separation of responsibilities across the system.
+ 
+## Overview
+ 
+The schema consists of **9 tables** grouped into three domains: users & roles, fleet management, and billing.
+ 
+---
+ 
+## Tables
+ 
+### Users & Roles
+ 
+| Table | Primary Key | Description |
+|-------|-------------|-------------|
+| `Parent` | `id` | Stores student's parent account. Holds contact info including an emergency phone and home address. |
+| `Driver` | `id` | Stores driver profiles with a unique identity document. |
+| `School` | `school_id` | Represents schools with name, phone, and address. |
+ 
+### Students
+ 
+| Table | Primary Key | Foreign Keys | Description |
+|-------|-------------|--------------|-------------|
+| `Student` | `id` | `parent_id`, `school_id`, `driver_id` | Central entity of the schema. Each student is linked to one parent, one school, and one assigned driver. |
+ 
+### Fleet
+ 
+| Table | Primary Key | Foreign Keys | Description |
+|-------|-------------|--------------|-------------|
+| `Vehicle` | `placa` | `driver_id` | Represents a vehicle assigned to a driver. Stores brand, model, year, color, seats, fuel type, and transmission. |
+| `Vehicle_maintenance` | `id` | `vehicle_id` | Logs maintenance events for a vehicle, including type, date, mileage, and an optional file attachment. |
+| `Vehicle_document` | `id` | `vehicle_id` | Stores official vehicle documents (e.g. insurance, license). Tracks issue date, expiration date, and status. |
+ 
+### Billing
+ 
+| Table | Primary Key | Foreign Keys | Description |
+|-------|-------------|--------------|-------------|
+| `Bill` | `id` | `parent_id` | Represents a charge issued to a parent, with amount, issue date, and payment status. |
+| `Payment_receipt` | `id` | `bill_id` | Records the proof of payment uploaded for a given bill, including the payment month and file attachments. |
+ 
+---
+ 
+## Relationships
+ 
+| From | To | Cardinality | Notes |
+|------|----|-------------|-------|
+| `Parent` | `Student` | 1 to many | A parent can have multiple students. |
+| `School` | `Student` | 1 to many | A school can have multiple students. |
+| `Driver` | `Student` | 1 to many | A driver can be assigned to multiple students. |
+| `Driver` | `Vehicle` | 1 to many | A driver can operate multiple vehicles. |
+| `Vehicle` | `Vehicle_maintenance` | 1 to many | A vehicle can have multiple maintenance records. |
+| `Vehicle` | `Vehicle_document` | 1 to many | A vehicle can have multiple associated documents. |
+| `Parent` | `Bill` | 1 to many | A parent can have multiple bills issued. |
+| `Bill` | `Payment_receipt` | 1 to 1 | Each bill has exactly one payment receipt associated with it. |
