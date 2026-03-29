@@ -471,8 +471,17 @@ During this sprint the team advanced on different modules and user stories of th
 
 This block/module was fully developed by Tomás Sepúlveda and Juan Pablo Restrepo
 
+---
+
 - The guardian payments and records
 - Vehicle management for drivers
+- Vehicle registration
+- Finance Dashboard
+- Receipt history
 
-Has been developed by Julián Jimenez and Miguel Angel Ortiz
+This block/module has been developed by Julián Jimenez and Miguel Angel Ortiz
+
+---
+
+- 
 
