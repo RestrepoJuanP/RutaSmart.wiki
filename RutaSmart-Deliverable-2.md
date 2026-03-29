@@ -474,10 +474,11 @@ This block/module was fully developed by Tomás Sepúlveda and Juan Pablo Restre
 ---
 
 - The guardian payments and records
-- Vehicle management for drivers
 - Vehicle registration
+- Vehicle list
 - Finance Dashboard
 - Receipt history
+- Payments screen
 
 This block/module has been developed by Julián Jimenez and Miguel Angel Ortiz
 
