@@ -295,43 +295,74 @@ The schema consists of **9 tables** grouped into three domains: users & roles, f
 | `Parent` | `Bill` | 1 to many | A parent can have multiple bills issued. |
 | `Bill` | `Payment_receipt` | 1 to 1 | Each bill has exactly one payment receipt associated with it. |
 
-# 1. Mockups.
-<img width="1918" height="892" alt="image" src="https://github.com/user-attachments/assets/c7a464e6-adc2-4002-acb5-e417643d5b69" />
-Login Screen
+# 1. Mockups
+
+<p align="center">
+  <img width="900" alt="Login Screen" src="https://github.com/user-attachments/assets/c7a464e6-adc2-4002-acb5-e417643d5b69" />
+</p>
+
+**Login Screen**  
 This screen allows users to sign in with their email and password. After validation, the system redirects them to the dashboard based on their role. It also provides a link for new users to register.
 
-<img width="1902" height="886" alt="image" src="https://github.com/user-attachments/assets/d64bb99d-08fb-4411-9e52-32fb65948a6f" />
-Driver Dashboard
+<p align="center">
+  <img width="900" alt="Driver Dashboard" src="https://github.com/user-attachments/assets/d64bb99d-08fb-4411-9e52-32fb65948a6f" />
+</p>
+
+**Driver Dashboard**  
 This dashboard is the main entry point for drivers. It provides quick access to vehicle management and finance features, including vehicle registration, vehicle listing, payment receipts, and expense control.
 
-<img width="1919" height="912" alt="image" src="https://github.com/user-attachments/assets/d60fa1a2-b5dc-4c74-9259-ab0f71b0d7ac" />
-Vehicle List
+<p align="center">
+  <img width="900" alt="Vehicle List" src="https://github.com/user-attachments/assets/d60fa1a2-b5dc-4c74-9259-ab0f71b0d7ac" />
+</p>
+
+**Vehicle List**  
 This screen shows the vehicles linked to the driver account. If no vehicles are registered, it displays an empty state message.
 
-<img width="1914" height="905" alt="image" src="https://github.com/user-attachments/assets/cda27e90-6839-488c-9941-eb51db9fff18" />
-Vehicle Registration
+<p align="center">
+  <img width="900" alt="Vehicle Registration" src="https://github.com/user-attachments/assets/cda27e90-6839-488c-9941-eb51db9fff18" />
+</p>
+
+**Vehicle Registration**  
 This screen allows drivers to register a vehicle by entering its basic and technical information, such as plate, brand, model, seats, fuel type, transmission, and engine size.
 
-<img width="1919" height="910" alt="image" src="https://github.com/user-attachments/assets/d28cc483-5b01-44c3-acef-f32c712617b2" />
-Finance Dashboard
+<p align="center">
+  <img width="900" alt="Finance Dashboard" src="https://github.com/user-attachments/assets/d28cc483-5b01-44c3-acef-f32c712617b2" />
+</p>
+
+**Finance Dashboard**  
 This dashboard gives drivers an overview of their financial activity, including income, expenses, balance, receipt status, and recent expense records.
 
-<img width="1919" height="912" alt="image" src="https://github.com/user-attachments/assets/31fd8064-ca0b-481f-9402-0bca0589eadd" />
-Receipt History
+<p align="center">
+  <img width="900" alt="Receipt History" src="https://github.com/user-attachments/assets/31fd8064-ca0b-481f-9402-0bca0589eadd" />
+</p>
+
+**Receipt History**  
 This screen shows the payment receipts submitted by guardians. Drivers can review their status and track pending, approved, or rejected records.
 
-<img width="1919" height="895" alt="image" src="https://github.com/user-attachments/assets/dbab08bd-de3f-4ffc-a6e6-e1ab559918a0" />
-Guardian Dashboard
+<p align="center">
+  <img width="900" alt="Guardian Dashboard" src="https://github.com/user-attachments/assets/dbab08bd-de3f-4ffc-a6e6-e1ab559918a0" />
+</p>
+
+**Guardian Dashboard**  
 This dashboard is the main entry point for guardians. It provides quick access to student management and payment receipt features.
 
-<img width="1919" height="911" alt="image" src="https://github.com/user-attachments/assets/4fbb70e5-f733-445d-af50-f6550fefcc86" />
-Student Management
+<p align="center">
+  <img width="900" alt="Student Management" src="https://github.com/user-attachments/assets/4fbb70e5-f733-445d-af50-f6550fefcc86" />
+</p>
+
+**Student Management**  
 This screen allows guardians to view and manage the active students linked to their account. If there are no students, it shows an empty state with an option to register one.
 
-<img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/c9461c9b-d73b-4619-99a4-ec267913c2e0" />
-Student Registration
+<p align="center">
+  <img width="900" alt="Student Registration" src="https://github.com/user-attachments/assets/c9461c9b-d73b-4619-99a4-ec267913c2e0" />
+</p>
+
+**Student Registration**  
 This screen allows guardians to register a student by entering personal, address, and tutor contact information.
 
-<img width="1919" height="907" alt="image" src="https://github.com/user-attachments/assets/9507dd9f-acfd-4f86-a8bb-2c4bee64f307" />
-Payments Screen
+<p align="center">
+  <img width="900" alt="Payments Screen" src="https://github.com/user-attachments/assets/9507dd9f-acfd-4f86-a8bb-2c4bee64f307" />
+</p>
+
+**Payments Screen**  
 This screen allows guardians to upload and track payment receipts. It also shows receipt status and supports filtering by month.
