@@ -367,8 +367,13 @@ This screen allows guardians to register a student by entering personal, address
 **Payments Screen**  
 This screen allows guardians to upload and track payment receipts. It also shows receipt status and supports filtering by month.
 
+---
+
 # 4. Video
 
+[Project Explanation and Advances Video](https://youtu.be/-ASDWnqcexs)
+
+---
 
 # 5. Project Management
 
