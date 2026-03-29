@@ -294,3 +294,8 @@ The schema consists of **9 tables** grouped into three domains: users & roles, f
 | `Vehicle` | `Vehicle_document` | 1 to many | A vehicle can have multiple associated documents. |
 | `Parent` | `Bill` | 1 to many | A parent can have multiple bills issued. |
 | `Bill` | `Payment_receipt` | 1 to 1 | Each bill has exactly one payment receipt associated with it. |
+
+# 1. Mockups.
+<img width="1918" height="892" alt="image" src="https://github.com/user-attachments/assets/c7a464e6-adc2-4002-acb5-e417643d5b69" />
+Login Screen
+This screen allows users to sign in with their email and password. After validation, the system redirects them to the dashboard based on their role. It also provides a link for new users to register.
