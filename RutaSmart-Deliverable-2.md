@@ -484,5 +484,18 @@ This block/module has been developed by Julián Jimenez and Miguel Angel Ortiz
 
 ---
 
-- 
+- Student management
+- Student registration 
+
+This block/module has been developed by Samuel Herrera
+
+---
+
+- Daily route generation
+- Map interface
+- Maps API connection 
+
+This module is currently being developed by Miguel Angel Ortiz
+
+---
 
