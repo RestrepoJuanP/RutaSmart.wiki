@@ -396,9 +396,8 @@ Weekly meetings are conducted to ensure alignment, task distribution, and progre
 ### Week 2
 
 **Completed**
-
-
-**Next Steps**
+- Distributed worked across team members and started planning on which user stories we would work first.
+- Identified the complexity of said user stories through a "planning poker" in which all team members participated.
 
 **Obstacles**
 - None identified.
@@ -408,9 +407,8 @@ Weekly meetings are conducted to ensure alignment, task distribution, and progre
 ### Week 3
 
 **Completed**
-
-
-**Next Steps**
+- Completed several user stories and made "mockups" on how they should work for the mvp.
+- Started planning for the video of advances made during this sprint.
 
 
 **Obstacles**
@@ -421,26 +419,24 @@ Weekly meetings are conducted to ensure alignment, task distribution, and progre
 ### Week 4
 
 **Completed**
-
-
-**Next Steps**
+- Completed the merge of all user stories in which the team had been working on.
+- Tested the application and its consistency after the merge
 
 
 **Obstacles**
-- Initial disagreements regarding visual design direction were resolved through team discussion and consensus.
+- Initial difficulties were seen as the merge process took place.
 
 ---
 
 ### Week 5
 
-**Completed**
-
-
-**Next Steps**
+**Activities**
+- 
+- Started working on more complex user stories like the route/map view and interface
 
 
 **Obstacles**
-- Audio inconsistencies in the video recording required re-editing for clarity.
+- None identified.
 
 ## 5.2 Sprint Retrospective
 
