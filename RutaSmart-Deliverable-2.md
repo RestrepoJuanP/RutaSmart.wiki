@@ -385,7 +385,8 @@ Weekly meetings are conducted to ensure alignment, task distribution, and progre
 ### Week 1
 
 **Activities**
-
+- Discussed different approaches for the making of various diagrams associated with the app.
+- Worked towards the planning of the second sprint
 
 **Obstacles**
 - None identified.
