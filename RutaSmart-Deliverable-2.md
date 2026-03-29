@@ -372,5 +372,73 @@ This screen allows guardians to upload and track payment receipts. It also shows
 
 # 5. Project Management
 
+## 5.1 Weekly Meetings Log
+
+Weekly meetings are conducted to ensure alignment, task distribution, and progress tracking. Each team member answers:
+
+- What did I do last week?
+- What will I do this week?
+- Are there any obstacles?
+
+---
+
+### Week 1
+
+**Activities**
+
+
+**Obstacles**
+- None identified.
+
+---
+
+### Week 2
+
+**Completed**
+
+
+**Next Steps**
+
+**Obstacles**
+- None identified.
+
+---
+
+### Week 3
+
+**Completed**
+
+
+**Next Steps**
+
+
+**Obstacles**
+- None identified.
+
+---
+
+### Week 4
+
+**Completed**
+
+
+**Next Steps**
+
+
+**Obstacles**
+- Initial disagreements regarding visual design direction were resolved through team discussion and consensus.
+
+---
+
+### Week 5
+
+**Completed**
+
+
+**Next Steps**
+
+
+**Obstacles**
+- Audio inconsistencies in the video recording required re-editing for clarity.
 
 
