@@ -431,8 +431,8 @@ Weekly meetings are conducted to ensure alignment, task distribution, and progre
 ### Week 5
 
 **Activities**
-- 
-- Started working on more complex user stories like the route/map view and interface
+- Checked the progress on our backlog and updated information on the project Wiki.
+- Started working on more complex user stories like the route/map view and interface.
 
 
 **Obstacles**
@@ -445,21 +445,34 @@ At the end of the development cycle, the team conducted a retrospective analysis
 ### What should we continue doing?
 
 - Using GitHub Issues for clear task tracking.
-- Defining acceptance criteria before implementation.
+- Defining acceptance criteria and complexity before implementation.
 - Maintaining version control discipline.
-- Conducting structured weekly meetings.
+- Conducting structured meetings in which the team can discuss any kind of topic about the development of the project.
 
 ### What should we start doing?
 
-- Assigning clear ownership of each major module (Routes, Finance, Maintenance).
-- Improving early alignment on UI/UX decisions.
-- Increasing intermediate documentation updates instead of batching changes.
+- Work more closely in the event of possible complications during the development of a user story/module.
+- Increase intermediate documentation of what is being worked on.
 
 ### What should we stop doing?
 
-- Advancing tasks without notifying the team.
 - Delaying documentation updates.
 - Leaving integration tasks for the final stages.
 
+
 ## 5.3 Requirements
+
+During this sprint the team advanced on different modules and user stories of the app.
+
+- The user account creation
+- The user authentication
+- The development of different views for each type of user
+- The consistency of the database for said users
+
+This block/module was fully developed by Tomás Sepúlveda and Juan Pablo Restrepo
+
+- The guardian payments and records
+- Vehicle management for drivers
+
+Has been developed by Julián Jimenez and Miguel Angel Ortiz
 
