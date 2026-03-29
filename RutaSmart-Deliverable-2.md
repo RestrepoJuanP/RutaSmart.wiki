@@ -441,4 +441,28 @@ Weekly meetings are conducted to ensure alignment, task distribution, and progre
 **Obstacles**
 - Audio inconsistencies in the video recording required re-editing for clarity.
 
+## 5.2 Sprint Retrospective
+
+At the end of the development cycle, the team conducted a retrospective analysis.
+
+### What should we continue doing?
+
+- Using GitHub Issues for clear task tracking.
+- Defining acceptance criteria before implementation.
+- Maintaining version control discipline.
+- Conducting structured weekly meetings.
+
+### What should we start doing?
+
+- Assigning clear ownership of each major module (Routes, Finance, Maintenance).
+- Improving early alignment on UI/UX decisions.
+- Increasing intermediate documentation updates instead of batching changes.
+
+### What should we stop doing?
+
+- Advancing tasks without notifying the team.
+- Delaying documentation updates.
+- Leaving integration tasks for the final stages.
+
+## 5.3 Requirements
 
