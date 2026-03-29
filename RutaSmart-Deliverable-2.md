@@ -295,7 +295,7 @@ The schema consists of **9 tables** grouped into three domains: users & roles, f
 | `Parent` | `Bill` | 1 to many | A parent can have multiple bills issued. |
 | `Bill` | `Payment_receipt` | 1 to 1 | Each bill has exactly one payment receipt associated with it. |
 
-# 1. Mockups
+# 2. Mockups
 
 <p align="center">
   <img width="900" alt="Login Screen" src="https://github.com/user-attachments/assets/c7a464e6-adc2-4002-acb5-e417643d5b69" />
@@ -366,3 +366,11 @@ This screen allows guardians to register a student by entering personal, address
 
 **Payments Screen**  
 This screen allows guardians to upload and track payment receipts. It also shows receipt status and supports filtering by month.
+
+# 4. Video
+
+
+# 5. Project Management
+
+
+
