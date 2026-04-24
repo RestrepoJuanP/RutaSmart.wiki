@@ -104,6 +104,8 @@ During this session you will assume the role of [parent / driver] and we will as
 
 ## 5.1. Backlog
 
+Backlog for the project can be found here: [Project's Backlog](https://github.com/users/RestrepoJuanP/projects/2)
+
 ## 5.2. Weekly Meetings
 
 ## 5.3. Retrospective
