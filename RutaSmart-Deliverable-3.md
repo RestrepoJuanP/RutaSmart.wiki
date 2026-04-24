@@ -2,6 +2,133 @@
 
 ## 1.1. Deployment Diagram
 
+### Introduction
+
+The deployment diagram for **RutaSmart** represents the physical distribution of the system across client devices, network infrastructure, application services, and external providers. The solution is composed of mobile/web clients used by drivers and guardians, an administrative web client, a centralized backend service, a relational database, and third-party services for maps and notifications. Communication between nodes occurs over **HTTPS** through the Internet. This deployment supports the main MVP functionalities, including user authentication, role-based access, student management, attendance confirmation, vehicle management, payment receipt registration, and financial/expense tracking.
+
+### Architectural rationale
+
+RutaSmart was defined as a platform with **client applications** for drivers, guardians, and administrators that communicate with a centralized backend API. The backend is responsible for business logic and persistence, and it integrates with external services for **maps** and **notifications**. The project documentation also states that a **payment gateway** may be incorporated in future iterations, but it is not part of the current MVP. 
+
+The deployment view also reflects the functional scope already defined for the project. RutaSmart includes user registration and authentication, role-based access control, student management, daily attendance confirmation, route planning and visualization, manual payment registration, vehicle maintenance, and financial tracking.
+
+### Current implementation basis
+
+In the current integrated repository, RutaSmart is implemented as a **single Django web application** with modules for `accounts`, `students`, `conductor`, `vehiculo`, `finanzas`, and `pagos`. For development, the repository currently uses **SQLite** as local persistence. However, for the deployment diagram, the database is modeled as a **relational database server** to represent the intended deployment-oriented architecture more clearly. Planned external services such as maps and notifications are shown as architecture-level integrations aligned with the SRS, even if they are not fully implemented in the current MVP.
+
+<img width="1434" height="762" alt="Deployment_Diagram_RutaSmart" src="https://github.com/user-attachments/assets/f8b90924-18e0-4ccc-b60a-e0dc2006d8c4" />
+
+### Nodes included in the diagram
+
+#### 1. `<<device>> Driver Mobile Device`
+
+**Technologies:** Android 13+ / iOS 17+, mobile browser or PWA, GPS / Location Services.  
+**Deployed artifact:** `RutaSmart Driver UI`.
+
+This node represents the driver’s mobile access point to the system. It supports authentication, dashboard access, student management, vehicle management, financial records, and future route-related operations. The SRS identifies drivers as primary users and explicitly states that they require fast access to route information, simple administrative tools, and minimal interaction steps during operation. 
+
+#### 2. `<<device>> Parent / Guardian Mobile Device`
+
+**Technologies:** Android 13+ / iOS 17+, mobile browser or PWA.  
+**Deployed artifact:** `RutaSmart Parent UI`.
+
+This node represents access for guardians or parents. It supports authentication, attendance confirmation, payment receipt upload, payment tracking, and future notification features. The project documentation defines parents/guardians as secondary users who need quick interactions, reliable notifications, and transparent payment information. 
+
+#### 3. `<<device>> Administrative Workstation`
+
+**Technologies:** Windows / macOS / Linux, Chrome / Edge / Firefox.  
+**Deployed artifact:** `RutaSmart Admin Web Panel`.
+
+This node represents administrative access through a desktop or laptop browser. Its purpose is user supervision, record monitoring, and administrative configuration. The SRS explicitly includes an **Administrative Web Panel** as one of the user interfaces of the platform.
+
+#### 4. `<<network>> Internet`
+
+**Technologies:** HTTPS / TLS 1.2+.  
+This node represents the communication medium that connects client devices, the backend, and external providers.
+
+The documentation states that Internet connectivity is required for syncing attendance confirmations, calculating routes, delivering notifications, and updating records in real time. It also states that communication between client and backend must use secure protocols such as HTTPS. 
+
+#### 5. `<<node>> Web / Application Server`
+
+**Technologies:** Python 3.11+, Django 6.0.3 project structure, Django monolith with modules `accounts`, `students`, `conductor`, `vehiculo`, `finanzas`, and `pagos`.  
+**Deployed artifacts:**
+- `RutaSmart Web Application`
+- `Authentication and Role Management Module`
+- `Student Management Module`
+- `Driver Support Module`
+- `Vehicle Management Module`
+- `Financial Tracking Module`
+- `Guardian Payment Module`
+
+This node centralizes the application logic. It handles authentication, role-based access, dashboard routing, business rules, file uploads, and persistence orchestration. This is consistent with the definition of a centralized backend API in the project perspective and with the integrated functional scope described in the SRS.
+
+#### 6. `<<database server>> Relational Database Server`
+
+**Technologies:** PostgreSQL 16 as deployment target / SQLite 3 in the current development repository.  
+**Stored data:** users, roles, students, attendance confirmations, vehicles, maintenance records, payment records, expenses, and notifications.
+
+The project documentation states that the backend persists operational data in a cloud database and must store user accounts, roles, student records, attendance confirmations, payment status, maintenance logs, and notifications.
+
+#### 7. `<<external service>> Maps Provider`
+
+**Technologies:** Google Maps Platform API or Mapbox API.  
+**Purpose:** geocoding, route calculation, map visualization, navigation support.
+
+This node is included because the project perspective explicitly states that RutaSmart depends on a **Maps API** for geocoding and route calculation/optimization support. It also aligns with the route planning and route visualization requirements in the SRS. 
+
+#### 8. `<<external service>> Notification Provider`
+
+**Technologies:** Firebase Cloud Messaging (FCM) or equivalent push notification provider.  
+**Purpose:** reminders, alerts, and push notifications.
+
+This node is justified because the project perspective explicitly includes a **Notification Service** and the functional requirements include parent notifications and operational alerts.
+
+#### 9. `<<external service>> Payment Gateway` *(future)*
+
+**Technologies:** Wompi / Mercado Pago / Stripe.  
+**Purpose:** online payment processing.
+
+This node must be marked as **future integration** because the project documentation states that a payment gateway may be incorporated in later versions and the user stories identify integrated electronic payment as **out of scope for the current MVP**. 
+
+### Communication paths
+
+The following communication paths should be represented in the UML Deployment Diagram:
+
+- `Driver Mobile Device -> Internet -> Web / Application Server` using **HTTPS/REST**.
+- `Parent / Guardian Mobile Device -> Internet -> Web / Application Server` using **HTTPS/REST**.
+- `Administrative Workstation -> Internet -> Web / Application Server` using **HTTPS/REST**.
+- `Web / Application Server <-> Relational Database Server` using **SQL**.
+- `Web / Application Server -> Maps Provider` using **HTTPS API**.
+- `Web / Application Server -> Notification Provider` using **Push API / HTTPS API**.
+- `Web / Application Server -> Payment Gateway` using **HTTPS API**, explicitly marked as **future**.
+
+These communication paths reflect the interfaces described in the project perspective and ensure that the diagram includes software, hardware, and network elements, as required by Deliverable 2.
+
+### Suggested visual organization
+
+To keep the diagram readable and aligned with UML deployment notation, the nodes should be arranged in three columns:
+
+- **Left:** client devices (`Driver Mobile Device`, `Parent / Guardian Mobile Device`, `Administrative Workstation`).
+- **Center:** infrastructure (`Internet`, `Web / Application Server`, `Relational Database Server`).
+- **Right:** external services (`Maps Provider`, `Notification Provider`, `Payment Gateway`).
+
+This organization highlights integration and makes it easier to explain the architecture during the deliverable presentation.
+
+### Node technologies summary
+
+- **Driver Mobile Device:** Android/iOS device, browser or PWA, GPS services.
+- **Parent / Guardian Mobile Device:** Android/iOS device, browser or PWA.
+- **Administrative Workstation:** desktop/laptop with browser access.
+- **Web / Application Server:** Python 3.11+, Django 6.0.3 structure, integrated Django modules.
+- **Relational Database Server:** PostgreSQL 16 (target deployment), SQLite 3 (current development persistence).
+- **Maps Provider:** Google Maps Platform API or Mapbox API.
+- **Notification Provider:** Firebase Cloud Messaging or equivalent push service.
+- **Payment Gateway (future):** Wompi / Mercado Pago / Stripe.
+
+### Conclusion
+
+The proposed deployment diagram is consistent with the architecture defined in the first deliverable and with the scope of the current MVP. It shows how client devices, backend services, the database, and planned external integrations collaborate to support RutaSmart’s core capabilities. It also clearly distinguishes between elements already present in the integrated codebase and services that remain planned or future-oriented.
+
 ## 1.2. Component Diagram
 
 ## 1.3.Data Model
