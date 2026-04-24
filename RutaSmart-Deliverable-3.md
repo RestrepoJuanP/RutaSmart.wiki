@@ -10,7 +10,7 @@
 
 # 3. Repository
 
-The repository with the app code is located here: 
+The repository with the app code is located here: [Project code](https://github.com/RestrepoJuanP/RutaSmart)
 
 # 4. Usability & User Experience Acceptance Test
 
