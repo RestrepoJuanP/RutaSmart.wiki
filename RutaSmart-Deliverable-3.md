@@ -112,4 +112,5 @@ During this session you will assume the role of [parent / driver] and we will as
 
 ## Video: "AI implementation in the project and demo of its functionality"
 
+[Project AI implementation demo video](https://youtu.be/FpZgjDETaAY)
 <https://youtu.be/FpZgjDETaAY>
