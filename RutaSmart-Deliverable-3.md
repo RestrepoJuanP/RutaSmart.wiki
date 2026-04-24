@@ -10,7 +10,7 @@
 
 # 3. Repository
 
-- The repository with the app code is located here: 
+The repository with the app code is located here: 
 
 # 4. Usability & User Experience Acceptance Test
 
@@ -21,24 +21,24 @@
 
 ## 4.2 General Objective of the Test
 
-* Validate that the user can create an account with a designated role and can access the respective functionalities of their role
+Validate that the user can create an account with a designated role and can access the respective functionalities of their role.
 
 ## 4.3 Scope of Evaluation
 
 * Functionalities / Modules to Evaluate:
 
-- Create account with assigned role and login.
-- Correctly show dashboard according to the selected role.
-- Registration.
-- Viewing and editing of students.
-- Upload and approve payment receipt.
-- View payment receipt history.
-- Sehicle registration for drivers and student assignment.
+Create account with assigned role and login.
+Correctly show dashboard according to the selected role.
+Registration.
+Viewing and editing of students.
+Upload and approve payment receipt.
+View payment receipt history.
+Sehicle registration for drivers and student assignment.
 
 * Out of Scope Functionalities:
 
-- Route creation.
-- Route recommendation using AI.
+Route creation.
+Route recommendation using AI.
 
 ## 4.4 Input and Output Criteria
 
@@ -54,12 +54,12 @@ Created an account, logged in and are able to obtain visual results on the respe
 
 * Type of User to Evaluate:
 
-- Students/Guardian.
-- Driver.
+Students/Guardian.
+Driver.
 
 * Relevant User Characteristics:
 
-- Users without previous experience between 18-60 years old.
+Users without previous experience between 18-60 years old.
 
 ## 4.6 Success Metrics
 
