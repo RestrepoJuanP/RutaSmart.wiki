@@ -131,6 +131,113 @@ The proposed deployment diagram is consistent with the architecture defined in t
 
 ## 1.2. Component Diagram
 
+## Overview
+
+The following component diagram represents the architectural decomposition of the RutaSmart system into its main software modules and their dependency relationships. The diagram focuses on the implementation view of the system, highlighting how different components interact with each other and with external services.
+
+The system is organized into logical packages, including client applications, core backend services, financial and operational management, communication services, and external integrations.
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/7b47de83-7173-4aad-a826-93f2a484cabe">
+    <img
+      alt="RutaSmart Component Diagram"
+      src="https://github.com/user-attachments/assets/7b47de83-7173-4aad-a826-93f2a484cabe"
+      width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Click the diagram to view it in full size.</sub>
+</p>
+
+---
+## Client Applications
+
+### Driver Mobile App
+Provides an interface for drivers to manage daily transportation operations. It allows drivers to create and manage students, confirm attendance, view and execute routes, register expenses and maintenance records, manage payments, and access financial summaries.
+
+### Parent App / Portal
+Allows parents to interact with the system by confirming student attendance, reviewing payment history, and receiving notifications related to transportation services.
+
+### Administrative Web Panel
+Provides administrative control over the system, including user management, role assignment, and system configuration.
+
+---
+
+## Core Backend Services
+
+### Authentication Component
+Handles user authentication processes such as login and registration. It is responsible for verifying user credentials and managing access control across the system.
+
+### User and Role Management Component
+Manages users and their associated roles (Driver, Parent, Admin). It controls permissions and ensures proper access to system functionalities.
+
+### Student Management Component
+Responsible for creating, updating, deactivating, and retrieving student information. This component is primarily used by drivers to manage their assigned students.
+
+### Attendance Component
+Manages daily attendance records for students. It allows attendance confirmation and provides data used by other modules such as route planning and notifications.
+
+### Route Planning Component
+Generates and manages transportation routes based on confirmed student attendance. It determines the sequence of stops and optimizes route execution.
+
+### Boarding and Drop-off Component
+Tracks the real-time status of student boarding and drop-off during route execution, ensuring operational visibility and control.
+
+---
+
+## Financial and Operational Management
+
+### Payments Component
+Handles the registration and tracking of payments made by parents for transportation services. It maintains payment history and supports financial calculations.
+
+### Expense Tracking Component
+Allows drivers to record operational expenses such as fuel, tolls, and other transportation-related costs.
+
+### Maintenance Component
+Manages vehicle maintenance records, including service history and maintenance alerts, ensuring proper vehicle operation.
+
+### Financial Summary Component
+Aggregates financial data by calculating total income, expenses, and balance over a specific period (e.g., monthly). It depends on both payments and expense data.
+
+---
+
+## Communication Services
+
+### Notification Component
+Responsible for sending notifications and alerts to users. It is triggered by events such as attendance changes, route updates, and maintenance alerts.
+
+---
+
+## External Integrations
+
+### Maps API
+Provides geolocation, routing, and navigation capabilities required by the route planning component.
+
+### Notification Service
+External service used to deliver push notifications to users in real time.
+
+### Cloud Database
+Centralized data storage system used by backend components to persist and retrieve application data.
+
+### Payment Gateway (Optional)
+External service intended for future integration to support online payment processing.
+
+---
+
+## Integration and Dependencies
+
+The system follows a centralized architecture where client applications interact with backend components through defined dependencies. Backend components are interconnected based on functional requirements, and several of them rely on external services for full functionality.
+
+Key integration aspects include:
+
+- Route Planning Component depends on the Maps API for route generation.
+- Notification Component depends on the Notification Service for message delivery.
+- Financial Summary Component depends on both Payments and Expense Tracking components.
+- Multiple backend components depend on the Cloud Database for data persistence.
+
+This structure ensures modularity, scalability, and clear separation of responsibilities across the system.
+
 ## 1.3.Data Model
 
 # 2. Corporate Image
