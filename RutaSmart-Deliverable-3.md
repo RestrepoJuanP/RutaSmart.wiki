@@ -138,10 +138,10 @@ The following component diagram represents the architectural decomposition of th
 The system is organized into logical packages, including client applications, core backend services, financial and operational management, communication services, and external integrations.
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/7b47de83-7173-4aad-a826-93f2a484cabe">
+  <a href="https://github.com/user-attachments/assets/4cf6e799-fc58-4cdc-aab5-7e1de899c7e2">
     <img
       alt="RutaSmart Component Diagram"
-      src="https://github.com/user-attachments/assets/7b47de83-7173-4aad-a826-93f2a484cabe"
+      src="https://github.com/user-attachments/assets/4cf6e799-fc58-4cdc-aab5-7e1de899c7e2"
       width="100%" />
   </a>
 </p>
