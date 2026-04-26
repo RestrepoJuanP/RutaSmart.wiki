@@ -296,6 +296,8 @@ The schema consists of **9 tables** grouped into three domains: users & roles, f
 | `Bill` | `Payment_receipt` | 1 to 1 | Each bill has exactly one payment receipt associated with it. |
 
 # 2. Corporate Image
+<img width="1254" height="1254" alt="ChatGPT Image 22 abr 2026, 03_51_20 p m" src="https://github.com/user-attachments/assets/ba4722ab-63eb-489d-a0b2-a81f9d70da46" />
+
 
 # 3. Repository
 
