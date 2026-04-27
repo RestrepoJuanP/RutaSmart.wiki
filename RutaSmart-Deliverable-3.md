@@ -517,13 +517,6 @@ RutaSmart MVP successfully meets the core application flows. Both users were abl
 | Low | Implement a collapsible student list in the conductor panel |
 | Low | Block future dates in payment receipt registration |
  
-**General recommendations**
-
-- Add hints and examples inside form fields so users know what to enter.
-- Fix the expense amount error before the next sprint — it affects user trust.
-- Add a short welcome guide for conductors showing the main modules on first login.
-- Make the link between the finance and payment sections clearer to avoid confusion between roles.
-
 # 5. Project Management
 
 ## 5.1. Backlog
