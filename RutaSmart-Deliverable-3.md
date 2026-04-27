@@ -137,15 +137,16 @@ The following component diagram represents the architectural decomposition of th
 
 The system is organized into logical packages, including client applications, core backend services, financial and operational management, communication services, and external integrations.
 
+In this case, the system introduces an AI component to assist the driver, providing intelligent insights and helping them better understand and optimize their routes.
+
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/4cf6e799-fc58-4cdc-aab5-7e1de899c7e2">
+  <a href="https://github.com/user-attachments/assets/80e51177-1714-41ea-b37f-f914d33ad202">
     <img
       alt="RutaSmart Component Diagram"
-      src="https://github.com/user-attachments/assets/4cf6e799-fc58-4cdc-aab5-7e1de899c7e2"
+      src="https://github.com/user-attachments/assets/80e51177-1714-41ea-b37f-f914d33ad202"
       width="100%" />
   </a>
 </p>
-
 <p align="center">
   <sub>Click the diagram to view it in full size.</sub>
 </p>
