@@ -405,7 +405,7 @@ During this session you will assume the role of [parent / driver] and we will as
  
 ### User 1
  
-**Profile:** User with conductor and guardian roles, familiar with basic web applications. Age range: 25–35. Intermediate technical level.
+**Profile:** Systems Engineering student at Universidad EAFIT, between 18 and 25 years old, with an intermediate-to-advanced technical level and regular use of web applications.
  
 **Tasks performed:**
 - Conductor account creation
@@ -437,7 +437,7 @@ During this session you will assume the role of [parent / driver] and we will as
  
 ### User 2
  
-**Profile:** User with conductor and guardian roles, no prior experience with RutaSmart. Age range: 30–40. Basic-to-intermediate technical level.
+**Profile:** Systems Engineering student at Universidad EAFIT, between 18 and 25 years old, with an intermediate-to-advanced technical level and regular use of web applications.
  
 **Tasks performed:**
 - Account creation
