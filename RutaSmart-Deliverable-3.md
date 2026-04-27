@@ -310,6 +310,19 @@ The schema consists of **9 tables** grouped into three domains: users & roles, f
   <sub>Click the diagram to view it in full size.</sub>
 </p>
 
+## Color Palette
+
+| Color | Hex | Uso |
+|-------|-----|-----|
+| ![](https://placehold.co/20x20/1A73E8/1A73E8.png) Azul principal | `#1A73E8` | Navbar / botón primario |
+| ![](https://placehold.co/20x20/1558B0/1558B0.png) Azul oscuro | `#1558B0` | Hover / énfasis |
+| ![](https://placehold.co/20x20/F5A623/F5A623.png) Ámbar | `#F5A623` | Gestionar rutas |
+| ![](https://placehold.co/20x20/27A060/27A060.png) Verde | `#27A060` | Ir a finanzas |
+| ![](https://placehold.co/20x20/1A1A1A/1A1A1A.png) Negro texto | `#1A1A1A` | Títulos |
+| ![](https://placehold.co/20x20/6B6B6B/6B6B6B.png) Gris texto | `#6B6B6B` | Descripciones |
+| ![](https://placehold.co/20x20/E0E0E0/E0E0E0.png) Gris borde | `#E0E0E0` | Bordes de cards |
+
+
 
 # 3. Repository
 
