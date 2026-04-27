@@ -310,6 +310,10 @@ The schema consists of **9 tables** grouped into three domains: users & roles, f
   <sub>Click the diagram to view it in full size.</sub>
 </p>
 
+## Slogan 
+
+### - **Conecta rutas, personas y confianza**
+
 ## Color Palette
 | Uso | Color | HEX |
 |---|---|---|
