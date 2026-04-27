@@ -311,16 +311,28 @@ The schema consists of **9 tables** grouped into three domains: users & roles, f
 </p>
 
 ## Color Palette
+| Uso | Color | HEX |
+|---|---|---|
+| Azul marino principal | ![#06245c](https://placehold.co/72x18/06245c/06245c.png) | `#06245c` |
+| Azul RutaSmart | ![#0b83f6](https://placehold.co/72x18/0b83f6/0b83f6.png) | `#0b83f6` |
+| Azul cielo | ![#13a0ea](https://placehold.co/72x18/13a0ea/13a0ea.png) | `#13a0ea` |
+| Verde bosque | ![#13653f](https://placehold.co/72x18/13653f/13653f.png) | `#13653f` |
+| Verde Acento | ![#86e95b](https://placehold.co/72x18/86e95b/86e95b.png) | `86e95b` |
+| Amarillo acento | ![#ffd95a](https://placehold.co/72x18/ffd95a/ffd95a.png) | `#ffd95a` |
+| Rojo acento | ![#e5484d](https://placehold.co/72x18/e5484d/e5484d.png) | `#e5484d` |
+| Texto oscuro | ![#021d49](https://placehold.co/72x18/021d49/021d49.png) | `#021d49` |
+| Texto secundario | ![#6b7280](https://placehold.co/72x18/6b7280/6b7280.png) | `#6b7280` |
+| Fondo claro | ![#f5f8fc](https://placehold.co/72x18/f5f8fc/f5f8fc.png) | `#f5f8fc` |
 
-| Color | Hex | Uso |
-|-------|-----|-----|
-| ![](https://placehold.co/20x20/1A73E8/1A73E8.png) Azul principal | `#1A73E8` | Navbar / botón primario |
-| ![](https://placehold.co/20x20/1558B0/1558B0.png) Azul oscuro | `#1558B0` | Hover / énfasis |
-| ![](https://placehold.co/20x20/F5A623/F5A623.png) Ámbar | `#F5A623` | Gestionar rutas |
-| ![](https://placehold.co/20x20/27A060/27A060.png) Verde | `#27A060` | Ir a finanzas |
-| ![](https://placehold.co/20x20/1A1A1A/1A1A1A.png) Negro texto | `#1A1A1A` | Títulos |
-| ![](https://placehold.co/20x20/6B6B6B/6B6B6B.png) Gris texto | `#6B6B6B` | Descripciones |
-| ![](https://placehold.co/20x20/E0E0E0/E0E0E0.png) Gris borde | `#E0E0E0` | Bordes de cards |
+## Main Interface Screenshots
+
+### Home Page
+<img width="1919" height="711" alt="Captura de pantalla 2026-04-26 201506" src="https://github.com/user-attachments/assets/e45fe027-99bb-4fbd-b6b5-d424c067eecb" />
+### Driver Dashboard
+<img width="1795" height="836" alt="Captura de pantalla 2026-04-26 201558" src="https://github.com/user-attachments/assets/a76632e1-0579-4777-8be2-071037a40145" />
+
+### Parent Dashboard
+<img width="1919" height="676" alt="Captura de pantalla 2026-04-26 201635" src="https://github.com/user-attachments/assets/09c00f22-1d93-4ae1-a5f8-543de5a66616" />
 
 
 
