@@ -397,8 +397,6 @@ The evaluator can: present the tasks that the user must perform, note errors and
 You will interact with RutaSmart, a web platform designed to manage school transportation centrally: it allows parents or guardians to register their children, upload payment receipts for the service and track them, and drivers to manage their vehicles and keep financial control of the payments received. In short, it seeks to replace WhatsApp groups, Excel spreadsheets and loose receipts with a single, orderly system.
 During this session you will assume the role of [parent / driver] and we will ask you to perform some tasks to check the proper performance of the application.
 
-# Usability Acceptance Test — RutaSmart MVP
- 
 ---
  
 ## 4.12 Test Execution Results (Minimum Two Users)
