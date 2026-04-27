@@ -397,11 +397,132 @@ The evaluator can: present the tasks that the user must perform, note errors and
 You will interact with RutaSmart, a web platform designed to manage school transportation centrally: it allows parents or guardians to register their children, upload payment receipts for the service and track them, and drivers to manage their vehicles and keep financial control of the payments received. In short, it seeks to replace WhatsApp groups, Excel spreadsheets and loose receipts with a single, orderly system.
 During this session you will assume the role of [parent / driver] and we will ask you to perform some tasks to check the proper performance of the application.
 
+# Usability Acceptance Test — RutaSmart MVP
+ 
+---
+ 
 ## 4.12 Test Execution Results (Minimum Two Users)
-
+ 
+### User 1
+ 
+**Profile:** User with conductor and guardian roles, familiar with basic web applications. Age range: 25–35. Intermediate technical level.
+ 
+**Tasks performed:**
+- Conductor account creation
+- Vehicle registration
+- Navigation through the finance module
+- Guardian account creation
+- Payment receipt upload
+**Metrics:**
+- Task completion rate: ~85% (completed most tasks independently)
+- Observed errors: 2 (minor confusion in the financial dashboard and payment module)
+- Flow issues: 4 (vehicle form, address field, expense-vehicle relationship, home screen)
+**Results per task:**
+ 
+| Task | Result | Observation |
+|------|--------|-------------|
+| Conductor account registration | Successful | No issues encountered |
+| Vehicle registration | Successful | Fields lacked descriptive hints, but task was completed |
+| Finance module | Completed with difficulty | Confusion between dashboard expenses and specific receipts |
+| Guardian account registration | Successful | No issues encountered |
+| Payment receipt upload | Completed with observations | Payment should be linked to an existing debt |
+ 
+**General observations:**
+- Account creation for both roles was smooth and unblocked.
+- Vehicle form fields lack sufficient guidance; placeholders or tooltips are recommended.
+- The relationship between registered expenses and the corresponding vehicle is not visually clear.
+- The home interface does not clearly guide the conductor toward next steps.
+- The address field has no suggested format, leading to inconsistent entries.
+---
+ 
+### User 2
+ 
+**Profile:** User with conductor and guardian roles, no prior experience with RutaSmart. Age range: 30–40. Basic-to-intermediate technical level.
+ 
+**Tasks performed:**
+- Account creation
+- Electric vehicle registration
+- Expense registration
+- Payment receipt upload
+- Student management
+**Metrics:**
+- Task completion rate: ~75% (completed main tasks with some interruptions due to unexpected validations)
+- Critical errors found: 5 (incorrect amount saved, cylinder field shown for electric vehicle, receipt accepts any name, seats allow value 1, future dates not blocked)
+- Flow issues: 4 ("line" field, address field, student list, conductor flow)
+**Results per task:**
+ 
+| Task | Result | Observation |
+|------|--------|-------------|
+| Account registration | Successful | No issues encountered |
+| Electric vehicle registration | Completed with difficulty | "Line" field lacks example; cylinder field shown even when not applicable |
+| Expense registration | Completed with error | Entered $25,000 but system saved $24,700 |
+| Receipt upload | Completed with observations | Accepts any name without validation |
+| Student management | Partially completed | Address field lacks format; list is not collapsible |
+ 
+**General observations:**
+- The user completed initial registration without difficulties, confirming that the authentication flow is solid.
+- The "line" field for vehicles has no description or example, causing unnecessary confusion.
+- The vehicle form does not apply conditional logic: selecting electric type still prompts for cylinder displacement.
+- A calculation error was detected in the expense module: the saved value does not match the entered value.
+- The payment receipt does not validate the holder's name, which represents a data integrity risk.
+- The number of seats field allows a value of 1, which is not valid for school transportation.
+- The system allows registering payments with future dates without any restriction.
+---
+ 
 ## 4.13 Results Analysis
-
+ 
+### Common issues across both users
+ 
+- **Address field:** Neither user found a guided format for entering addresses, both in the conductor registration and student management modules.
+- **Finance module:** Both users experienced difficulty navigating between general expenses and specific receipts.
+- **Forms without context:** Fields such as "line" and "cylinder displacement" lack sufficient context for users to understand what is expected.
+- **Payment module:** The absence of validations and the disconnect between payments and debts caused confusion in both cases.
+### Performance differences
+ 
+User 1 completed most tasks fluently, encountering difficulties mainly in understanding the financial module. User 2, when exploring more specific features such as the electric vehicle form and expense registration, encountered business logic errors that interrupted some tasks — though in no case was there a complete blocker.
+ 
+### System strengths
+ 
+- The registration and authentication flow is robust and clear across both roles.
+- Vehicle creation works correctly for the standard case (conventional vehicle).
+- Route visualization was identified as correct and useful by User 2.
+- The authentication flow builds trust from the very first interaction.
+- The overall module structure is understandable at a macro level.
+### Critical pain points
+ 
+- Calculation error in the expense module (discrepancy between entered and saved amount).
+- Absent conditional logic in the vehicle form based on fuel type.
+- Missing validations in payment receipts (holder name, future dates).
+- Home screen and financial dashboard need stronger visual guidance for the user.
+---
+ 
 ## 4.14 Conclusions and Improvement Opportunities
+ 
+### Compliance with usability expectations
+ 
+RutaSmart MVP successfully meets the core application flows. Both users were able to complete most of their tasks without external assistance, which indicates that the navigation architecture and registration flow are solid. The difficulties encountered were primarily related to missing validations, absent conditional logic in forms, and limited contextual guidance in certain fields — all of which are addressable in the next iteration.
+ 
+### Prioritized improvements for the next iteration
+ 
+| Priority | Improvement |
+|----------|-------------|
+| High | Fix the calculation error in the expense registration module |
+| High | Add a guided format or input mask to the address field |
+| High | Validate the holder's name in the payment receipt form |
+| High | Implement conditional logic in the vehicle form (electric vehicles do not require cylinder displacement) |
+| Medium | Add a tooltip or example to the vehicle "line" field |
+| Medium | Link the payment module to the guardian's active debts |
+| Medium | Redesign the conductor flow with a step-by-step guide |
+| Medium | Set a valid minimum seat count (≥ 4) in the vehicle form |
+| Low | Implement a collapsible student list in the conductor panel |
+| Low | Block future dates in payment receipt registration |
+ 
+### General recommendations
+ 
+- Strengthen contextual guidance within forms through placeholders, inline examples, and help messages.
+- Prioritize fixing the amount calculation error before the next sprint, as it directly undermines user trust in the system.
+- Consider a brief onboarding flow for conductors that highlights available modules upon first login.
+- Make the connection between the finance and payment modules more explicit to reduce role-based confusion.
 
 # 5. Project Management
 
